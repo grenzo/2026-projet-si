@@ -1,0 +1,1217 @@
+﻿numero;date;heure;logiciel;site;gravite;description;duree_arret_min;ventes_perdues_estimees_eur;resolu_par
+INC-0001;2025-10-01;08:43;Gestion des commandes web;Web;2;statut de commande faux dans l'espace client;0;301;DSI
+INC-0002;2025-10-01;14:01;Réseau des magasins (hors portefeuille);Brignoles;2;liaison du magasin coupée pendant 242 minutes;242;;opérateur
+INC-0003;2025-10-01;14:02;Caisses Ocrelia;Brignoles;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (242 minutes);0;0;DSI
+INC-0004;2025-10-01;14:06;Caisses Ocrelia;Aix-en-Provence;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0005;2025-10-01;17:20;Tableaux de bord;Siège;4;demande d'un nouvel indicateur;0;;DSI
+INC-0006;2025-10-02;16:32;Caisses Ocrelia;Orange Nord;2;la caisse redémarre seule;0;;éditeur
+INC-0007;2025-10-02;19:09;Gestion des commandes web;Web;3;réservation de stock en double;0;369;DSI
+INC-0008;2025-10-03;08:56;Tableaux de bord;Siège;2;chiffre de marge faux pour une famille;0;;DSI
+INC-0009;2025-10-03;12:14;Caisses Ocrelia;Châteaurenard;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0010;2025-10-03;17:16;Fiches produits;Siège;3;prix différent entre le site et le magasin;0;;DSI
+INC-0011;2025-10-03;17:33;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;DSI
+INC-0012;2025-10-04;08:41;Paie et RH;Siège;3;planning d'un magasin non publié;0;;DSI
+INC-0013;2025-10-04;14:23;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-0014;2025-10-04;17:52;Réseau des magasins (hors portefeuille);Plan-de-Campagne;2;liaison du magasin coupée pendant 281 minutes;281;;opérateur
+INC-0015;2025-10-04;17:53;Caisses Ocrelia;Plan-de-Campagne;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (281 minutes);0;0;DSI
+INC-0016;2025-10-07;09:28;Paiement par carte;Nîmes Ville Active;2;paiement sans contact refusé;0;;prestataire
+INC-0017;2025-10-08;08:21;Entrepôt (WMS);Entrepôt Salon;3;réassort d'un magasin parti incomplet;0;;éditeur
+INC-0018;2025-10-08;16:19;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;éditeur
+INC-0019;2025-10-09;11:04;Entrepôt (WMS);Entrepôt Salon;2;lenteur à la validation des vagues;30;;DSI
+INC-0020;2025-10-09;13:51;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;éditeur
+INC-0021;2025-10-09;14:07;Site de vente en ligne;Web;2;photo absente sur une page produit;0;;éditeur
+INC-0022;2025-10-09;19:26;Caisses Ocrelia;Aubagne;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0023;2025-10-10;08:26;Fiches produits;Siège;3;fiche produit sans photo sur le site;0;;DSI
+INC-0024;2025-10-10;14:07;Fidélité et CRM;Siège;3;client en double dans la base;0;;éditeur
+INC-0025;2025-10-10;14:54;Caisses Ocrelia;Plan-de-Campagne;4;demande de création d'un compte caissier;0;;DSI
+INC-0026;2025-10-11;10:05;Réseau des magasins (hors portefeuille);Hyères;2;liaison du magasin coupée pendant 126 minutes;126;;opérateur
+INC-0027;2025-10-11;10:11;Caisses Ocrelia;Hyères;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (126 minutes);0;0;DSI
+INC-0028;2025-10-11;10:27;Caisses Ocrelia;Gardanne;2;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0029;2025-10-11;12:05;Caisses Ocrelia;Marseille Grand Littoral;2;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0030;2025-10-11;13:05;Caisses Ocrelia;Manosque;3;la caisse redémarre seule;0;;DSI
+INC-0031;2025-10-11;15:22;Comptes pros;Siège;2;facture mensuelle d'un artisan non partie;0;;éditeur
+INC-0032;2025-10-12;15:21;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;DSI
+INC-0033;2025-10-12;16:34;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;DSI
+INC-0034;2025-10-13;11:52;Caisses Ocrelia;Nîmes Ville Active;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0035;2025-10-13;20:02;Caisses Ocrelia;Plan-de-Campagne;3;la caisse redémarre seule;0;;DSI
+INC-0036;2025-10-14;08:14;Entrepôt (WMS);Entrepôt Salon;3;emplacement de stock faux;0;;éditeur
+INC-0037;2025-10-14;16:36;Paiement par carte;Draguignan;2;paiement sans contact refusé;0;;prestataire
+INC-0038;2025-10-15;07:21;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;DSI
+INC-0039;2025-10-15;14:08;Réseau des magasins (hors portefeuille);Toulon La Garde;2;liaison du magasin coupée pendant 199 minutes;199;;opérateur
+INC-0040;2025-10-15;14:09;Caisses Ocrelia;Toulon La Garde;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (199 minutes);0;0;DSI
+INC-0041;2025-10-15;19:32;Caisses Ocrelia;Brignoles;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0042;2025-10-16;14:19;Site de vente en ligne;Web;2;page produit sans prix;0;;éditeur
+INC-0043;2025-10-16;15:37;Caisses Ocrelia;Arles;4;demande de création d'un compte caissier;0;;éditeur
+INC-0044;2025-10-16;17:08;EDI fournisseurs;Siège;3;message de commande (ORDERS) rejeté par un fournisseur;0;;prestataire
+INC-0045;2025-10-17;14:11;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;223;DSI
+INC-0046;2025-10-17;17:03;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-0047;2025-10-17;17:19;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;542;DSI
+INC-0048;2025-10-17;20:15;Réseau des magasins (hors portefeuille);Draguignan;2;liaison du magasin coupée pendant 31 minutes;31;;opérateur
+INC-0049;2025-10-17;20:18;Caisses Ocrelia;Draguignan;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (31 minutes);0;0;DSI
+INC-0050;2025-10-18;07:00;Paie et RH;Siège;3;bulletin de paie à corriger;0;;DSI
+INC-0051;2025-10-18;11:01;Caisses Ocrelia;Pertuis Sud;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0052;2025-10-18;12:45;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;277;DSI
+INC-0053;2025-10-18;14:10;Caisses Ocrelia;Châteaurenard;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0054;2025-10-20;10:18;Caisses Ocrelia;Avignon Nord;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0055;2025-10-20;14:40;Site de vente en ligne;Web;3;lenteur du site;0;;DSI
+INC-0056;2025-10-20;15:31;Site de vente en ligne;Web;3;photo absente sur une page produit;0;;DSI
+INC-0057;2025-10-20;16:43;Caisses Ocrelia;Orange Nord;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0058;2025-10-21;08:23;Gestion des commandes web;Web;2;réservation de stock en double;0;263;DSI
+INC-0059;2025-10-21;10:03;Paiement par carte;La Seyne-sur-Mer;3;terminal à remplacer;0;;prestataire
+INC-0060;2025-10-21;14:04;Site de vente en ligne;Web;2;code promotion refusé;0;;éditeur
+INC-0061;2025-10-21;15:27;Entrepôt (WMS);Entrepôt Salon;3;emplacement de stock faux;0;;DSI
+INC-0062;2025-10-21;16:41;EDI fournisseurs;Siège;3;avis d'expédition (DESADV) reçu en double;0;;DSI
+INC-0063;2025-10-22;08:43;Caisses Ocrelia;Nîmes;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0064;2025-10-22;18:11;Caisses Ocrelia;Hyères;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-0065;2025-10-22;19:07;Réseau des magasins (hors portefeuille);Draguignan;2;liaison du magasin coupée pendant 185 minutes;185;;opérateur
+INC-0066;2025-10-22;19:12;Caisses Ocrelia;Draguignan;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (185 minutes);0;0;DSI
+INC-0067;2025-10-23;10:59;Réseau des magasins (hors portefeuille);Draguignan;2;liaison du magasin coupée pendant 143 minutes;143;;opérateur
+INC-0068;2025-10-23;11:01;Caisses Ocrelia;Draguignan;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (143 minutes);0;0;DSI
+INC-0069;2025-10-23;12:19;Comptabilité générale;Siège;3;facture fournisseur saisie en double;0;;éditeur
+INC-0070;2025-10-23;14:23;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;433;DSI
+INC-0071;2025-10-23;15:05;Caisses Ocrelia;Nîmes Ville Active;2;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0072;2025-10-24;10:08;Entrepôt (WMS);Entrepôt Salon;2;lenteur à la validation des vagues;38;;DSI
+INC-0073;2025-10-24;14:01;Caisses Ocrelia;Hyères;4;demande de création d'un compte caissier;0;;DSI
+INC-0074;2025-10-24;18:08;Réseau des magasins (hors portefeuille);Aix-en-Provence;2;liaison du magasin coupée pendant 296 minutes;296;;opérateur
+INC-0075;2025-10-24;18:09;Caisses Ocrelia;Aix-en-Provence;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (296 minutes);0;0;DSI
+INC-0076;2025-10-25;09:49;Caisses Ocrelia;Châteaurenard;4;demande de création d'un compte caissier;0;;DSI
+INC-0077;2025-10-26;19:51;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;DSI
+INC-0078;2025-10-27;11:38;Caisses Ocrelia;La Seyne-sur-Mer;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0079;2025-10-27;12:10;Caisses Ocrelia;Draguignan;4;demande de création d'un compte caissier;0;;DSI
+INC-0080;2025-10-28;08:19;Caisses Ocrelia;Hyères;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0081;2025-10-28;12:03;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;DSI
+INC-0082;2025-10-28;16:47;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;DSI
+INC-0083;2025-10-29;09:24;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-0084;2025-10-29;15:47;Paiement par carte;Plan-de-Campagne;2;terminal à remplacer;0;;prestataire
+INC-0085;2025-10-30;08:48;EDI fournisseurs;Siège;3;avis d'expédition (DESADV) reçu en double;0;;DSI
+INC-0086;2025-10-30;20:10;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;éditeur
+INC-0087;2025-10-31;07:57;Comptes pros;Siège;3;facture PDF illisible pour le client;0;;éditeur
+INC-0088;2025-10-31;12:12;Caisses Ocrelia;Nîmes;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0089;2025-10-31;12:28;Paie et RH;Siège;3;bulletin de paie à corriger;0;;DSI
+INC-0090;2025-10-31;18:46;Caisses Ocrelia;Nîmes;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0091;2025-11-01;11:14;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;éditeur
+INC-0092;2025-11-01;11:18;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;DSI
+INC-0093;2025-11-01;16:53;Fidélité et CRM;Siège;3;points de fidélité non crédités;0;;DSI
+INC-0094;2025-11-01;16:54;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;éditeur
+INC-0095;2025-11-01;16:58;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;240;DSI
+INC-0096;2025-11-01;19:54;Paiement par carte;Marseille Grand Littoral;2;paiement sans contact refusé;0;;prestataire
+INC-0097;2025-11-03;09:04;Paie et RH;Siège;4;demande d'un accès;0;;éditeur
+INC-0098;2025-11-03;10:41;Caisses Ocrelia;Vitrolles;2;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-0099;2025-11-03;14:16;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;480;DSI
+INC-0100;2025-11-03;20:16;Entrepôt (WMS);Entrepôt Salon;3;scanner de quai déconnecté;0;;DSI
+INC-0101;2025-11-03;20:28;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;éditeur
+INC-0102;2025-11-04;10:35;Réseau des magasins (hors portefeuille);Draguignan;2;liaison du magasin coupée pendant 105 minutes;105;;opérateur
+INC-0103;2025-11-04;10:39;Caisses Ocrelia;Draguignan;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (105 minutes);0;0;DSI
+INC-0104;2025-11-04;12:30;Caisses Ocrelia;Hyères;3;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-0105;2025-11-04;12:55;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;174;DSI
+INC-0106;2025-11-04;19:27;Site de vente en ligne;Web;2;lenteur du site;13;;DSI
+INC-0107;2025-11-05;11:13;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;DSI
+INC-0108;2025-11-05;11:34;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;éditeur
+INC-0109;2025-11-05;11:48;Tableaux de bord;Siège;3;chiffre de marge faux pour une famille;0;;DSI
+INC-0110;2025-11-05;14:24;EDI fournisseurs;Siège;2;avis d'expédition (DESADV) reçu en double;0;;DSI
+INC-0111;2025-11-05;14:32;EDI fournisseurs;Siège;3;message de commande (ORDERS) rejeté par un fournisseur;0;;DSI
+INC-0112;2025-11-05;20:07;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;DSI
+INC-0113;2025-11-06;07:56;Caisses Ocrelia;Vitrolles;2;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0114;2025-11-06;11:36;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;399;DSI
+INC-0115;2025-11-06;13:51;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;DSI
+INC-0116;2025-11-06;15:51;Comptabilité générale;Siège;3;facture fournisseur saisie en double;0;;éditeur
+INC-0117;2025-11-06;16:51;Site de vente en ligne;Web;2;lenteur du site;13;;éditeur
+INC-0118;2025-11-06;17:19;Entrepôt (WMS);Entrepôt Salon;2;réassort d'un magasin parti incomplet;0;;éditeur
+INC-0119;2025-11-06;20:54;Caisses Ocrelia;Avignon Nord;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-0120;2025-11-07;09:36;EDI fournisseurs;Siège;2;avis d'expédition (DESADV) reçu en double;0;;prestataire
+INC-0121;2025-11-07;11:12;Gestion des commandes web;Web;3;réservation de stock en double;0;591;DSI
+INC-0122;2025-11-07;16:55;Paiement par carte;Arles;3;paiement sans contact refusé;0;;prestataire
+INC-0123;2025-11-07;20:25;Caisses Ocrelia;Marseille La Valentine;3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-0124;2025-11-08;07:05;Caisses Ocrelia;Pertuis Sud;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0125;2025-11-08;07:35;Comptes pros;Siège;3;facture mensuelle d'un artisan non partie;0;;DSI
+INC-0126;2025-11-08;09:45;Caisses Ocrelia;Avignon Sud;2;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0127;2025-11-08;15:52;Caisses Ocrelia;Istres;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0128;2025-11-08;16:46;Caisses Ocrelia;Marseille Grand Littoral;4;demande de création d'un compte caissier;0;;éditeur
+INC-0129;2025-11-08;19:49;Caisses Ocrelia;Plan-de-Campagne;3;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-0130;2025-11-10;14:27;Caisses Ocrelia;Toulon La Garde;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0131;2025-11-10;14:53;Caisses Ocrelia;Aubagne;4;demande de création d'un compte caissier;0;;éditeur
+INC-0132;2025-11-10;15:57;Caisses Ocrelia;Orange Nord;4;demande de création d'un compte caissier;0;;DSI
+INC-0133;2025-11-10;18:18;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;éditeur
+INC-0134;2025-11-10;20:01;Caisses Ocrelia;Pertuis Sud;3;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0135;2025-11-11;09:43;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;éditeur
+INC-0136;2025-11-11;16:40;Gestion des commandes web;Web;2;statut de commande faux dans l'espace client;0;138;DSI
+INC-0137;2025-11-11;17:42;Réseau des magasins (hors portefeuille);Aix-en-Provence;2;liaison du magasin coupée pendant 266 minutes;266;;opérateur
+INC-0138;2025-11-11;17:46;Caisses Ocrelia;Aix-en-Provence;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (266 minutes);0;0;DSI
+INC-0139;2025-11-11;20:18;Caisses Ocrelia;Avignon Nord;4;demande de création d'un compte caissier;0;;éditeur
+INC-0140;2025-11-12;16:47;Entrepôt (WMS);Entrepôt Salon;3;emplacement de stock faux;0;;éditeur
+INC-0141;2025-11-12;19:34;Gestion des commandes web;Web;2;commande web restée « en préparation » après livraison;0;102;DSI
+INC-0142;2025-11-13;11:21;Comptes pros;Siège;2;devis impossible à transformer en commande;20;;éditeur
+INC-0143;2025-11-13;11:38;Caisses Ocrelia;Gardanne;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0144;2025-11-13;16:33;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;592;DSI
+INC-0145;2025-11-14;08:51;Tableaux de bord;Siège;4;demande d'un nouvel indicateur;0;;DSI
+INC-0146;2025-11-14;11:26;Comptes pros;Siège;2;facture PDF illisible pour le client;0;;DSI
+INC-0147;2025-11-14;14:28;Fiches produits;Siège;3;prix différent entre le site et le magasin;0;;DSI
+INC-0148;2025-11-14;18:29;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;395;DSI
+INC-0149;2025-11-17;15:07;Site de vente en ligne;Web;3;photo absente sur une page produit;0;;éditeur
+INC-0150;2025-11-17;15:10;Caisses Ocrelia;Arles;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0151;2025-11-17;15:53;Caisses Ocrelia;Avignon Nord;2;la caisse redémarre seule;0;;DSI
+INC-0152;2025-11-18;07:43;Comptabilité générale;Siège;4;demande d'un accès;0;;éditeur
+INC-0153;2025-11-18;08:05;Tableaux de bord;Siège;3;tableau du lundi pas à jour;0;;DSI
+INC-0154;2025-11-18;12:32;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;585;DSI
+INC-0155;2025-11-18;16:19;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-0156;2025-11-18;17:05;Caisses Ocrelia;Draguignan;4;demande de création d'un compte caissier;0;;DSI
+INC-0157;2025-11-19;14:26;Gestion des commandes web;Web;2;statut de commande faux dans l'espace client;0;198;DSI
+INC-0158;2025-11-19;17:49;Comptes pros;Siège;3;facture PDF illisible pour le client;0;;DSI
+INC-0159;2025-11-20;16:13;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;303;DSI
+INC-0160;2025-11-21;14:39;Caisses Ocrelia;Plan-de-Campagne;3;la caisse redémarre seule;0;;éditeur
+INC-0161;2025-11-22;09:12;Caisses Ocrelia;Hyères;2;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0162;2025-11-22;17:46;Caisses Ocrelia;Châteaurenard;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0163;2025-11-24;06:44;Entrepôt (WMS);Entrepôt Salon;1;vague de préparation en erreur au-delà de 9 000 lignes : 4 100 lignes non préparées, commandes web livrées en retard ou annulées;180;22000;éditeur
+INC-0164;2025-11-24;09:36;Caisses Ocrelia;Marseille La Valentine;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-0165;2025-11-24;13:10;Site de vente en ligne;Web;3;page produit sans prix;0;;DSI
+INC-0166;2025-11-24;16:12;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;197;DSI
+INC-0167;2025-11-24;16:49;Caisses Ocrelia;Arles;2;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0168;2025-11-24;19:15;Caisses Ocrelia;La Seyne-sur-Mer;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-0169;2025-11-25;07:42;Tableaux de bord;Siège;4;demande d'un nouvel indicateur;0;;DSI
+INC-0170;2025-11-25;13:56;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;éditeur
+INC-0171;2025-11-25;15:43;Caisses Ocrelia;Nîmes;3;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0172;2025-11-25;19:30;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;DSI
+INC-0173;2025-11-26;10:36;Entrepôt (WMS);Entrepôt Salon;3;lenteur à la validation des vagues;0;;éditeur
+INC-0174;2025-11-26;11:19;Caisses Ocrelia;Toulon La Garde;2;la caisse redémarre seule;0;;éditeur
+INC-0175;2025-11-26;11:41;Caisses Ocrelia;Aix-en-Provence;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0176;2025-11-26;12:56;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;175;DSI
+INC-0177;2025-11-26;16:45;Caisses Ocrelia;Nîmes;3;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-0178;2025-11-27;07:58;Site de vente en ligne;Web;2;page produit sans prix;0;;éditeur
+INC-0179;2025-11-27;10:28;Caisses Ocrelia;Marseille Grand Littoral;3;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-0180;2025-11-27;15:51;Caisses Ocrelia;Marseille La Valentine;4;demande de création d'un compte caissier;0;;éditeur
+INC-0181;2025-11-28;07:31;Caisses Ocrelia;Hyères;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0182;2025-11-28;09:44;Tableaux de bord;Siège;2;cube indisponible le lundi matin;30;;DSI
+INC-0183;2025-11-28;10:15;Gestion des commandes web;Web;1;"Black Friday : gestion des commandes web arrêtée (saturée) ; plus de réservation de stock, commandes web bloquées";300;140000;DSI
+INC-0184;2025-11-28;15:59;Caisses Ocrelia;Marseille La Valentine;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0185;2025-11-28;17:09;ERP Ocrelia;Siège;2;écart de stock entre ERP et inventaire;0;;éditeur
+INC-0186;2025-11-28;17:24;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;DSI
+INC-0187;2025-11-28;17:30;Caisses Ocrelia;Pertuis Sud;2;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0188;2025-11-28;20:47;Caisses Ocrelia;Istres;2;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0189;2025-11-29;06:46;Entrepôt (WMS);Entrepôt Salon;1;vague de préparation en erreur au-delà de 9 000 lignes : 5 600 lignes non préparées, commandes web livrées en retard ou annulées;240;38000;éditeur
+INC-0190;2025-11-29;10:19;Caisses Ocrelia;Aubagne;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0191;2025-11-29;11:05;Site de vente en ligne;Web;2;code promotion refusé;0;;éditeur
+INC-0192;2025-11-29;20:23;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;DSI
+INC-0193;2025-12-01;06:50;Entrepôt (WMS);Entrepôt Salon;1;vague de préparation en erreur au-delà de 9 000 lignes : 3 800 lignes non préparées, commandes web livrées en retard ou annulées;150;19000;éditeur
+INC-0194;2025-12-01;07:29;Caisses Ocrelia;Aubagne;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0195;2025-12-01;10:56;Caisses Ocrelia;Marseille La Valentine;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0196;2025-12-01;11:00;Réseau des magasins (hors portefeuille);Avignon Sud;2;liaison du magasin coupée pendant 36 minutes;36;;opérateur
+INC-0197;2025-12-01;11:03;Caisses Ocrelia;Avignon Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (36 minutes);0;0;DSI
+INC-0198;2025-12-01;11:54;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;éditeur
+INC-0199;2025-12-01;12:08;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-0200;2025-12-01;15:49;Comptes pros;Siège;3;facture PDF illisible pour le client;0;;éditeur
+INC-0201;2025-12-02;08:35;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;DSI
+INC-0202;2025-12-02;08:41;Entrepôt (WMS);Entrepôt Salon;2;réassort d'un magasin parti incomplet;0;;DSI
+INC-0203;2025-12-02;10:49;Tableaux de bord;Siège;2;chiffre de marge faux pour une famille;0;;DSI
+INC-0204;2025-12-02;14:00;Comptabilité générale;Siège;4;demande d'un accès;0;;DSI
+INC-0205;2025-12-02;14:25;Fidélité et CRM;Siège;3;client en double dans la base;0;;DSI
+INC-0206;2025-12-02;14:38;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;272;DSI
+INC-0207;2025-12-02;16:00;Paiement par carte;Avignon Sud;3;terminal de paiement hors service;0;;prestataire
+INC-0208;2025-12-02;20:02;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;éditeur
+INC-0209;2025-12-03;07:51;Réseau des magasins (hors portefeuille);Istres;2;liaison du magasin coupée pendant 77 minutes;77;;opérateur
+INC-0210;2025-12-03;07:55;Caisses Ocrelia;Istres;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (77 minutes);0;0;DSI
+INC-0211;2025-12-03;09:06;Site de vente en ligne;Web;3;lenteur du site;0;;éditeur
+INC-0212;2025-12-03;10:07;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;589;DSI
+INC-0213;2025-12-03;16:14;Paie et RH;Siège;4;demande d'un accès;0;;éditeur
+INC-0214;2025-12-04;09:19;EDI fournisseurs;Siège;2;avis d'expédition manquant : réception saisie à la main;0;;prestataire
+INC-0215;2025-12-04;11:23;Comptes pros;Siège;2;remise pro mal appliquée sur un devis;0;;éditeur
+INC-0216;2025-12-04;13:02;Fidélité et CRM;Siège;3;e-mail de campagne parti avec un lien cassé;0;;éditeur
+INC-0217;2025-12-04;19:15;Tableaux de bord;Siège;3;tableau du lundi pas à jour;0;;DSI
+INC-0218;2025-12-04;20:28;Réseau des magasins (hors portefeuille);Pertuis Sud;2;liaison du magasin coupée pendant 182 minutes;182;;opérateur
+INC-0219;2025-12-04;20:30;Caisses Ocrelia;Pertuis Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (182 minutes);0;0;DSI
+INC-0220;2025-12-05;06:39;Entrepôt (WMS);Entrepôt Salon;1;vague de préparation en erreur au-delà de 9 000 lignes : 6 200 lignes non préparées, commandes web livrées en retard ou annulées;300;46000;éditeur
+INC-0221;2025-12-05;10:11;Site de vente en ligne;Web;2;photo absente sur une page produit;0;;éditeur
+INC-0222;2025-12-05;13:44;Caisses Ocrelia;Brignoles;3;la caisse redémarre seule;0;;DSI
+INC-0223;2025-12-05;16:48;Caisses Ocrelia;Avignon Nord;2;la caisse redémarre seule;0;;DSI
+INC-0224;2025-12-05;20:31;Fiches produits;Siège;3;fiche produit sans photo sur le site;0;;DSI
+INC-0225;2025-12-06;17:14;Entrepôt (WMS);Entrepôt Salon;3;lenteur à la validation des vagues;0;;éditeur
+INC-0226;2025-12-06;17:36;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;DSI
+INC-0227;2025-12-07;14:48;Entrepôt (WMS);Entrepôt Salon;2;scanner de quai déconnecté;57;;DSI
+INC-0228;2025-12-08;06:23;Entrepôt (WMS);Entrepôt Salon;1;vague de préparation en erreur au-delà de 9 000 lignes : 4 900 lignes non préparées, commandes web livrées en retard ou annulées;210;31000;éditeur
+INC-0229;2025-12-08;10:25;Paie et RH;Siège;4;demande d'un accès;0;;DSI
+INC-0230;2025-12-08;12:04;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;DSI
+INC-0231;2025-12-08;14:10;Fiches produits;Siège;3;prix différent entre le site et le magasin;0;;DSI
+INC-0232;2025-12-08;17:28;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;éditeur
+INC-0233;2025-12-09;07:43;EDI fournisseurs;Siège;2;avis d'expédition manquant : réception saisie à la main;0;;DSI
+INC-0234;2025-12-09;09:34;Entrepôt (WMS);Entrepôt Salon;3;lenteur à la validation des vagues;0;;DSI
+INC-0235;2025-12-09;11:33;Réseau des magasins (hors portefeuille);Gardanne;2;liaison du magasin coupée pendant 175 minutes;175;;opérateur
+INC-0236;2025-12-09;11:38;Caisses Ocrelia;Gardanne;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (175 minutes);0;0;DSI
+INC-0237;2025-12-09;13:17;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;293;DSI
+INC-0238;2025-12-09;17:56;Caisses Ocrelia;Manosque;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-0239;2025-12-09;19:33;Tableaux de bord;Siège;2;cube indisponible le lundi matin;53;;DSI
+INC-0240;2025-12-09;20:25;Paiement par carte;Martigues;3;paiement sans contact refusé;0;;prestataire
+INC-0241;2025-12-10;10:26;Réseau des magasins (hors portefeuille);Hyères;2;liaison du magasin coupée pendant 32 minutes;32;;opérateur
+INC-0242;2025-12-10;10:28;Caisses Ocrelia;Hyères;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (32 minutes);0;0;DSI
+INC-0243;2025-12-10;12:10;Entrepôt (WMS);Entrepôt Salon;2;étiquette de colis illisible;0;;éditeur
+INC-0244;2025-12-10;14:35;Entrepôt (WMS);Entrepôt Salon;3;lenteur à la validation des vagues;0;;éditeur
+INC-0245;2025-12-10;15:31;Caisses Ocrelia;Orange Nord;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0246;2025-12-10;18:46;Caisses Ocrelia;La Seyne-sur-Mer;4;demande de création d'un compte caissier;0;;DSI
+INC-0247;2025-12-10;18:59;Caisses Ocrelia;La Seyne-sur-Mer;3;la caisse redémarre seule;0;;DSI
+INC-0248;2025-12-11;09:48;Caisses Ocrelia;Plan-de-Campagne;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0249;2025-12-11;12:03;Caisses Ocrelia;Brignoles;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0250;2025-12-11;12:53;Caisses Ocrelia;Plan-de-Campagne;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0251;2025-12-11;15:57;Paiement par carte;Hyères;2;terminal de paiement hors service;0;;prestataire
+INC-0252;2025-12-12;06:25;Entrepôt (WMS);Entrepôt Salon;1;vague de préparation en erreur au-delà de 9 000 lignes : 7 400 lignes non préparées, commandes web livrées en retard ou annulées;360;58000;éditeur
+INC-0253;2025-12-12;12:02;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;442;DSI
+INC-0254;2025-12-12;13:04;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;éditeur
+INC-0255;2025-12-12;13:37;Tableaux de bord;Siège;4;demande d'un nouvel indicateur;0;;DSI
+INC-0256;2025-12-12;16:44;Fidélité et CRM;Siège;3;client en double dans la base;0;;éditeur
+INC-0257;2025-12-13;07:49;Comptes pros;Siège;2;devis impossible à transformer en commande;26;;DSI
+INC-0258;2025-12-13;10:58;Caisses Ocrelia;Marseille La Valentine;3;la caisse redémarre seule;0;;DSI
+INC-0259;2025-12-13;17:36;Entrepôt (WMS);Entrepôt Salon;2;lenteur à la validation des vagues;60;;éditeur
+INC-0260;2025-12-13;18:28;Paiement par carte;Toulon La Garde;2;terminal à remplacer;0;;prestataire
+INC-0261;2025-12-15;06:22;Entrepôt (WMS);Entrepôt Salon;1;vague de préparation en erreur au-delà de 9 000 lignes : 6 100 lignes non préparées, commandes web livrées en retard ou annulées;270;44000;éditeur
+INC-0262;2025-12-15;08:18;EDI fournisseurs;Siège;3;message de commande (ORDERS) rejeté par un fournisseur;0;;prestataire
+INC-0263;2025-12-15;09:14;Gestion des commandes web;Web;3;réservation de stock en double;0;341;DSI
+INC-0264;2025-12-15;12:37;Paie et RH;Siège;4;demande d'un accès;0;;éditeur
+INC-0265;2025-12-15;15:43;Caisses Ocrelia;Avignon Sud;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0266;2025-12-15;19:08;Caisses Ocrelia;Plan-de-Campagne;2;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0267;2025-12-16;09:22;Entrepôt (WMS);Entrepôt Salon;3;réassort d'un magasin parti incomplet;0;;DSI
+INC-0268;2025-12-16;09:40;ERP Ocrelia;Siège;2;coupure de courant au siège : ERP arrêté (salle des serveurs);360;0;DSI
+INC-0269;2025-12-16;09:40;Gestion des commandes web;Siège;1;coupure de courant au siège : gestion des commandes web arrêtée, commandes web bloquées;360;95000;DSI
+INC-0270;2025-12-16;09:40;Entrepôt (WMS);Siège;1;coupure de courant au siège : l'entrepôt ne peut plus préparer (le WMS tourne au siège);360;85000;DSI
+INC-0271;2025-12-16;09:40;Comptes pros;Siège;2;coupure de courant au siège : comptes pros arrêtés, devis impossibles en magasin;360;30000;DSI
+INC-0272;2025-12-16;09:40;Tableaux de bord;Siège;3;coupure de courant au siège : tableaux de bord indisponibles;360;0;DSI
+INC-0273;2025-12-16;09:52;Caisses Ocrelia;tous les magasins Ocrelia;3;"coupure de courant au siège : serveur central des caisses injoignable ; les 25 magasins encaissent en mode hors ligne, tickets remontés à 16 h";0;0;DSI
+INC-0274;2025-12-16;14:45;Réseau des magasins (hors portefeuille);Pertuis Sud;2;liaison du magasin coupée pendant 133 minutes;133;;opérateur
+INC-0275;2025-12-16;14:50;Caisses Ocrelia;Pertuis Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (133 minutes);0;0;DSI
+INC-0276;2025-12-17;06:35;Entrepôt (WMS);Entrepôt Salon;1;vague de préparation en erreur au-delà de 9 000 lignes : 8 300 lignes non préparées, commandes web livrées en retard ou annulées;420;64000;éditeur
+INC-0277;2025-12-18;07:59;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;129;DSI
+INC-0278;2025-12-18;10:19;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-0279;2025-12-18;13:37;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;595;DSI
+INC-0280;2025-12-18;17:18;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;DSI
+INC-0281;2025-12-19;06:50;Entrepôt (WMS);Entrepôt Salon;1;vague de préparation en erreur au-delà de 9 000 lignes : 6 900 lignes non préparées, commandes web livrées en retard ou annulées;330;52000;éditeur
+INC-0282;2025-12-19;07:44;Caisses Ocrelia;Marseille La Valentine;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0283;2025-12-19;09:37;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;279;DSI
+INC-0284;2025-12-19;10:04;Site de vente en ligne;Web;3;photo absente sur une page produit;0;;DSI
+INC-0285;2025-12-19;15:53;Caisses Ocrelia;Manosque;2;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0286;2025-12-20;06:43;Entrepôt (WMS);Entrepôt Salon;1;vague de préparation en erreur au-delà de 9 000 lignes : 5 200 lignes non préparées, commandes web livrées en retard ou annulées;240;36000;éditeur
+INC-0287;2025-12-20;10:27;Caisses Ocrelia;Aubagne;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-0288;2025-12-20;13:51;Caisses Ocrelia;Arles;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0289;2025-12-20;18:58;Caisses Ocrelia;Nîmes Ville Active;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0290;2025-12-20;20:37;Comptes pros;Siège;3;facture PDF illisible pour le client;0;;DSI
+INC-0291;2025-12-22;06:49;Entrepôt (WMS);Entrepôt Salon;1;vague de préparation en erreur au-delà de 9 000 lignes : 3 900 lignes non préparées, commandes web livrées en retard ou annulées;180;21000;éditeur
+INC-0292;2025-12-22;07:20;Gestion des commandes web;Web;3;réservation de stock en double;0;447;DSI
+INC-0293;2025-12-22;10:11;Comptabilité générale;Siège;4;demande d'un accès;0;;éditeur
+INC-0294;2025-12-23;09:28;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-0295;2025-12-23;14:24;Paie et RH;Siège;4;demande d'un accès;0;;DSI
+INC-0296;2025-12-23;16:45;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;190;DSI
+INC-0297;2025-12-24;08:31;Caisses Ocrelia;Marseille Grand Littoral;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0298;2025-12-24;08:51;Entrepôt (WMS);Entrepôt Salon;2;scanner de quai déconnecté;12;;éditeur
+INC-0299;2025-12-24;10:15;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;DSI
+INC-0300;2025-12-24;16:13;Caisses Ocrelia;Châteaurenard;2;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0301;2025-12-25;12:37;Entrepôt (WMS);Entrepôt Salon;3;scanner de quai déconnecté;0;;éditeur
+INC-0302;2025-12-25;14:49;Caisses Ocrelia;Marseille Grand Littoral;2;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-0303;2025-12-25;17:01;Caisses Ocrelia;Orange Nord;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0304;2025-12-26;13:40;Site de vente en ligne;Web;3;lenteur du site;0;;éditeur
+INC-0305;2025-12-26;14:00;Caisses Ocrelia;Avignon Nord;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0306;2025-12-26;15:38;Site de vente en ligne;Web;3;photo absente sur une page produit;0;;DSI
+INC-0307;2025-12-26;17:16;Gestion des commandes web;Web;3;réservation de stock en double;0;173;DSI
+INC-0308;2025-12-27;09:28;Entrepôt (WMS);Entrepôt Salon;2;réassort d'un magasin parti incomplet;0;;DSI
+INC-0309;2025-12-29;07:23;Tableaux de bord;Siège;2;chiffre de marge faux pour une famille;0;;DSI
+INC-0310;2025-12-29;07:38;Réseau des magasins (hors portefeuille);Manosque;2;liaison du magasin coupée pendant 238 minutes;238;;opérateur
+INC-0311;2025-12-29;07:41;Caisses Ocrelia;Manosque;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (238 minutes);0;0;DSI
+INC-0312;2025-12-29;09:12;Paie et RH;Siège;4;demande d'un accès;0;;DSI
+INC-0313;2025-12-29;11:44;Site de vente en ligne;Web;3;lenteur du site;0;;éditeur
+INC-0314;2025-12-30;08:14;Caisses Ocrelia;Avignon Sud;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0315;2025-12-30;12:04;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-0316;2025-12-30;15:01;ERP Ocrelia;Siège;2;écart de stock entre ERP et inventaire;0;;éditeur
+INC-0317;2025-12-30;17:18;Réseau des magasins (hors portefeuille);Salon-de-Provence;2;liaison du magasin coupée pendant 93 minutes;93;;opérateur
+INC-0318;2025-12-30;17:19;Caisses Ocrelia;Salon-de-Provence;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (93 minutes);0;0;DSI
+INC-0319;2025-12-30;20:33;Tableaux de bord;Siège;2;chiffre de marge faux pour une famille;0;;DSI
+INC-0320;2025-12-31;09:09;Paie et RH;Siège;4;demande d'un accès;0;;DSI
+INC-0321;2025-12-31;10:35;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;270;DSI
+INC-0322;2025-12-31;14:05;Caisses Ocrelia;Toulon La Garde;4;demande de création d'un compte caissier;0;;DSI
+INC-0323;2025-12-31;16:31;Caisses Ocrelia;Cavaillon Est;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0324;2025-12-31;17:33;Caisses Ocrelia;Orange Nord;4;demande de création d'un compte caissier;0;;DSI
+INC-0325;2025-12-31;19:28;Entrepôt (WMS);Entrepôt Salon;3;lenteur à la validation des vagues;0;;DSI
+INC-0326;2025-12-31;20:06;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;514;DSI
+INC-0327;2025-12-31;20:49;Réseau des magasins (hors portefeuille);Hyères;2;liaison du magasin coupée pendant 142 minutes;142;;opérateur
+INC-0328;2025-12-31;20:54;Caisses Ocrelia;Hyères;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (142 minutes);0;0;DSI
+INC-0329;2026-01-01;15:08;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-0330;2026-01-01;15:09;Caisses Ocrelia;Avignon Nord;2;la caisse redémarre seule;0;;DSI
+INC-0331;2026-01-02;07:55;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;DSI
+INC-0332;2026-01-02;09:05;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;éditeur
+INC-0333;2026-01-02;13:34;Comptes pros;Siège;2;facture PDF illisible pour le client;0;;DSI
+INC-0334;2026-01-02;15:12;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;DSI
+INC-0335;2026-01-03;11:57;Caisses Ocrelia;Aubagne;2;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0336;2026-01-03;17:34;Paie et RH;Siège;3;bulletin de paie à corriger;0;;éditeur
+INC-0337;2026-01-03;18:01;Comptabilité générale;Siège;3;écriture d'achat en double;0;;DSI
+INC-0338;2026-01-04;13:23;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;DSI
+INC-0339;2026-01-04;17:19;Site de vente en ligne;Web;3;lenteur du site;0;;DSI
+INC-0340;2026-01-05;09:21;Comptes pros;Siège;2;facture PDF illisible pour le client;0;;DSI
+INC-0341;2026-01-05;10:42;Site de vente en ligne;Web;3;photo absente sur une page produit;0;;éditeur
+INC-0342;2026-01-05;11:07;Caisses Ocrelia;Brignoles;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0343;2026-01-05;11:27;Tableaux de bord;Siège;3;chiffre de marge faux pour une famille;0;;DSI
+INC-0344;2026-01-05;12:26;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;DSI
+INC-0345;2026-01-05;13:40;Comptabilité générale;Siège;3;écriture d'achat en double;0;;éditeur
+INC-0346;2026-01-06;08:45;Caisses Ocrelia;Draguignan;3;la caisse redémarre seule;0;;DSI
+INC-0347;2026-01-06;16:42;Caisses Ocrelia;Châteaurenard;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0348;2026-01-06;20:01;Paiement par carte;Marseille La Valentine;2;terminal de paiement hors service;0;;prestataire
+INC-0349;2026-01-07;07:23;Fiches produits;Siège;3;prix différent entre le site et le magasin;0;;DSI
+INC-0350;2026-01-07;09:00;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;259;DSI
+INC-0351;2026-01-07;16:28;Caisses Ocrelia;Aix-en-Provence;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0352;2026-01-08;08:22;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;214;DSI
+INC-0353;2026-01-08;10:09;Comptes pros;Siège;3;facture PDF illisible pour le client;0;;éditeur
+INC-0354;2026-01-08;12:15;Réseau des magasins (hors portefeuille);Orange Nord;2;liaison du magasin coupée pendant 238 minutes;238;;opérateur
+INC-0355;2026-01-08;12:20;Caisses Ocrelia;Orange Nord;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (238 minutes);0;0;DSI
+INC-0356;2026-01-08;14:11;Fiches produits;Siège;3;fiche produit sans photo sur le site;0;;DSI
+INC-0357;2026-01-08;15:46;Caisses Ocrelia;Marseille La Valentine;3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-0358;2026-01-08;16:49;Caisses Ocrelia;Gardanne;3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-0359;2026-01-08;19:27;Caisses Ocrelia;Orange Nord;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0360;2026-01-09;08:29;Caisses Ocrelia;Toulon La Garde;3;la caisse redémarre seule;0;;DSI
+INC-0361;2026-01-09;14:46;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;DSI
+INC-0362;2026-01-09;15:34;Caisses Ocrelia;Avignon Sud;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0363;2026-01-10;11:04;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;éditeur
+INC-0364;2026-01-10;12:35;Réseau des magasins (hors portefeuille);Avignon Sud;2;liaison du magasin coupée pendant 56 minutes;56;;opérateur
+INC-0365;2026-01-10;12:36;Caisses Ocrelia;Avignon Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (56 minutes);0;0;DSI
+INC-0366;2026-01-10;12:50;Caisses Ocrelia;Draguignan;3;la caisse redémarre seule;0;;éditeur
+INC-0367;2026-01-10;16:24;Tableaux de bord;Siège;4;demande d'un nouvel indicateur;0;;DSI
+INC-0368;2026-01-12;07:51;Tableaux de bord;Siège;3;cube indisponible le lundi matin;0;;DSI
+INC-0369;2026-01-12;11:07;Tableaux de bord;Siège;3;cube indisponible le lundi matin;0;;DSI
+INC-0370;2026-01-12;14:33;Caisses Ocrelia;Istres;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0371;2026-01-12;20:32;Réseau des magasins (hors portefeuille);Plan-de-Campagne;2;liaison du magasin coupée pendant 54 minutes;54;;opérateur
+INC-0372;2026-01-12;20:33;Caisses Ocrelia;Plan-de-Campagne;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (54 minutes);0;0;DSI
+INC-0373;2026-01-13;11:28;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;DSI
+INC-0374;2026-01-13;15:50;Tableaux de bord;Siège;2;chiffre de marge faux pour une famille;0;;DSI
+INC-0375;2026-01-13;16:10;Caisses Ocrelia;Draguignan;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0376;2026-01-13;16:43;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;éditeur
+INC-0377;2026-01-14;09:58;Site de vente en ligne;Web;2;code promotion refusé;0;;éditeur
+INC-0378;2026-01-14;10:53;ERP Ocrelia;Siège;2;écart de stock entre ERP et inventaire;0;;DSI
+INC-0379;2026-01-14;16:58;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;éditeur
+INC-0380;2026-01-14;20:13;Caisses Ocrelia;Toulon La Garde;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0381;2026-01-14;20:37;EDI fournisseurs;Siège;3;avis d'expédition (DESADV) reçu en double;0;;prestataire
+INC-0382;2026-01-15;09:01;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;295;DSI
+INC-0383;2026-01-16;07:16;Caisses Ocrelia;Gardanne;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0384;2026-01-16;07:53;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;125;DSI
+INC-0385;2026-01-16;11:40;Entrepôt (WMS);Entrepôt Salon;3;réassort d'un magasin parti incomplet;0;;DSI
+INC-0386;2026-01-17;10:11;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;250;DSI
+INC-0387;2026-01-17;17:14;Caisses Ocrelia;Pertuis Sud;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0388;2026-01-17;19:02;Caisses Ocrelia;Cavaillon Est;2;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0389;2026-01-19;08:29;Caisses Ocrelia;Draguignan;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0390;2026-01-19;11:39;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;187;DSI
+INC-0391;2026-01-19;13:04;Tableaux de bord;Siège;2;cube indisponible le lundi matin;84;;DSI
+INC-0392;2026-01-19;14:26;Fidélité et CRM;Siège;3;points de fidélité non crédités;0;;DSI
+INC-0393;2026-01-19;15:27;Caisses Ocrelia;Nîmes Ville Active;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0394;2026-01-19;20:00;Fidélité et CRM;Siège;3;points de fidélité non crédités;0;;éditeur
+INC-0395;2026-01-20;09:38;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;éditeur
+INC-0396;2026-01-20;10:01;Fidélité et CRM;Siège;3;points de fidélité non crédités;0;;DSI
+INC-0397;2026-01-20;10:38;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;DSI
+INC-0398;2026-01-20;12:20;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;138;DSI
+INC-0399;2026-01-21;07:49;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;DSI
+INC-0400;2026-01-21;15:07;Caisses Ocrelia;Orange Nord;4;demande de création d'un compte caissier;0;;DSI
+INC-0401;2026-01-21;16:48;EDI fournisseurs;Siège;3;message de commande (ORDERS) rejeté par un fournisseur;0;;prestataire
+INC-0402;2026-01-21;18:25;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;309;DSI
+INC-0403;2026-01-21;19:27;Caisses Ocrelia;Brignoles;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0404;2026-01-21;20:26;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;463;DSI
+INC-0405;2026-01-23;16:01;Caisses Ocrelia;Manosque;4;demande de création d'un compte caissier;0;;DSI
+INC-0406;2026-01-23;17:33;Caisses Ocrelia;Arles;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0407;2026-01-25;18:16;Caisses Ocrelia;Nîmes;3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-0408;2026-01-26;11:05;Paie et RH;Siège;4;demande d'un accès;0;;éditeur
+INC-0409;2026-01-27;10:10;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;DSI
+INC-0410;2026-01-27;20:43;EDI fournisseurs;Siège;3;avis d'expédition (DESADV) reçu en double;0;;DSI
+INC-0411;2026-01-28;16:18;Gestion des commandes web;Web;3;réservation de stock en double;0;630;DSI
+INC-0412;2026-01-28;16:45;ERP Ocrelia;Siège;2;prix faux sur un produit en promotion;0;;éditeur
+INC-0413;2026-01-28;19:35;Tableaux de bord;Siège;2;chiffre de marge faux pour une famille;0;;DSI
+INC-0414;2026-01-28;20:29;Caisses Ocrelia;Draguignan;4;demande de création d'un compte caissier;0;;DSI
+INC-0415;2026-01-29;14:17;Comptes pros;Siège;3;facture PDF illisible pour le client;0;;DSI
+INC-0416;2026-01-30;10:40;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;éditeur
+INC-0417;2026-01-30;10:43;Réseau des magasins (hors portefeuille);Gardanne;2;liaison du magasin coupée pendant 220 minutes;220;;opérateur
+INC-0418;2026-01-30;10:46;Caisses Ocrelia;Gardanne;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (220 minutes);0;0;DSI
+INC-0419;2026-01-30;15:17;Site de vente en ligne;Web;2;lenteur du site;16;;DSI
+INC-0420;2026-01-30;19:51;Caisses Ocrelia;Salon-de-Provence;3;la caisse redémarre seule;0;;DSI
+INC-0421;2026-01-31;11:15;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;307;DSI
+INC-0422;2026-01-31;13:56;Paiement par carte;Aubagne;3;paiement sans contact refusé;0;;prestataire
+INC-0423;2026-01-31;14:33;Caisses Ocrelia;Istres;3;la caisse redémarre seule;0;;DSI
+INC-0424;2026-01-31;19:35;Site de vente en ligne;Web;3;lenteur du site;0;;éditeur
+INC-0425;2026-02-02;10:34;Caisses Ocrelia;Nîmes Ville Active;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-0426;2026-02-02;13:05;Gestion des commandes web;Web;3;réservation de stock en double;0;117;DSI
+INC-0427;2026-02-02;13:13;EDI fournisseurs;Siège;3;avis d'expédition (DESADV) reçu en double;0;;DSI
+INC-0428;2026-02-02;14:35;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;éditeur
+INC-0429;2026-02-02;17:00;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;éditeur
+INC-0430;2026-02-02;17:23;ERP Ocrelia;Siège;2;lenteur à la saisie des commandes fournisseurs;69;;DSI
+INC-0431;2026-02-04;08:57;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;325;DSI
+INC-0432;2026-02-04;18:42;Caisses Ocrelia;Marseille La Valentine;2;la caisse redémarre seule;0;;DSI
+INC-0433;2026-02-04;18:53;Caisses Ocrelia;Marseille Grand Littoral;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0434;2026-02-04;19:24;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;144;DSI
+INC-0435;2026-02-04;19:51;Caisses Ocrelia;Marseille La Valentine;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0436;2026-02-05;08:17;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;éditeur
+INC-0437;2026-02-05;09:54;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;299;DSI
+INC-0438;2026-02-05;15:20;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;373;DSI
+INC-0439;2026-02-05;19:22;Caisses Ocrelia;Plan-de-Campagne;4;demande de création d'un compte caissier;0;;éditeur
+INC-0440;2026-02-06;19:24;Site de vente en ligne;Web;3;code promotion refusé;0;;éditeur
+INC-0441;2026-02-07;16:34;Entrepôt (WMS);Entrepôt Salon;3;emplacement de stock faux;0;;éditeur
+INC-0442;2026-02-07;16:58;Site de vente en ligne;Web;3;photo absente sur une page produit;0;;éditeur
+INC-0443;2026-02-08;14:48;Site de vente en ligne;Web;3;lenteur du site;0;;DSI
+INC-0444;2026-02-09;07:56;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;DSI
+INC-0445;2026-02-09;19:06;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;éditeur
+INC-0446;2026-02-10;11:05;Caisses Ocrelia;Plan-de-Campagne;2;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0447;2026-02-11;15:40;Comptes pros;Siège;3;facture PDF illisible pour le client;0;;DSI
+INC-0448;2026-02-11;19:49;Caisses Ocrelia;Vitrolles;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0449;2026-02-12;07:29;Caisses Ocrelia;Avignon Nord;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0450;2026-02-12;09:08;Paie et RH;Siège;3;bulletin de paie à corriger;0;;éditeur
+INC-0451;2026-02-12;12:58;Caisses Ocrelia;Manosque;4;demande de création d'un compte caissier;0;;DSI
+INC-0452;2026-02-12;16:03;Caisses Ocrelia;Orange Nord;3;la caisse redémarre seule;0;;DSI
+INC-0453;2026-02-12;17:36;Site de vente en ligne;Web;3;code promotion refusé;0;;DSI
+INC-0454;2026-02-13;12:26;Caisses Ocrelia;Plan-de-Campagne;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0455;2026-02-13;12:59;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;442;DSI
+INC-0456;2026-02-13;13:22;Tableaux de bord;Siège;4;demande d'un nouvel indicateur;0;;DSI
+INC-0457;2026-02-13;20:30;Réseau des magasins (hors portefeuille);Aubagne;2;liaison du magasin coupée pendant 50 minutes;50;;opérateur
+INC-0458;2026-02-13;20:36;Caisses Ocrelia;Aubagne;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (50 minutes);0;0;DSI
+INC-0459;2026-02-14;09:08;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;132;DSI
+INC-0460;2026-02-14;10:05;Caisses Ocrelia;Nîmes;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0461;2026-02-14;12:31;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;éditeur
+INC-0462;2026-02-14;17:40;Réseau des magasins (hors portefeuille);Aix-en-Provence;2;liaison du magasin coupée pendant 39 minutes;39;;opérateur
+INC-0463;2026-02-14;17:43;Caisses Ocrelia;Aix-en-Provence;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (39 minutes);0;0;DSI
+INC-0464;2026-02-16;16:52;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;DSI
+INC-0465;2026-02-17;11:52;Caisses Ocrelia;Manosque;3;la caisse redémarre seule;0;;éditeur
+INC-0466;2026-02-17;18:19;Caisses Ocrelia;Toulon La Garde;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0467;2026-02-17;20:19;Comptabilité générale;Siège;3;facture fournisseur saisie en double;0;;DSI
+INC-0468;2026-02-18;11:59;Tableaux de bord;Siège;3;cube indisponible le lundi matin;0;;DSI
+INC-0469;2026-02-18;20:09;Tableaux de bord;Siège;2;tableau du lundi pas à jour;0;;DSI
+INC-0470;2026-02-19;11:45;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;445;DSI
+INC-0471;2026-02-19;19:43;Tableaux de bord;Siège;3;tableau du lundi pas à jour;0;;DSI
+INC-0472;2026-02-19;20:47;Réseau des magasins (hors portefeuille);Pertuis Sud;2;liaison du magasin coupée pendant 119 minutes;119;;opérateur
+INC-0473;2026-02-19;20:50;Caisses Ocrelia;Pertuis Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (119 minutes);0;0;DSI
+INC-0474;2026-02-20;08:07;Réseau des magasins (hors portefeuille);Marseille La Valentine;2;liaison du magasin coupée pendant 165 minutes;165;;opérateur
+INC-0475;2026-02-20;08:13;Caisses Ocrelia;Marseille La Valentine;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (165 minutes);0;0;DSI
+INC-0476;2026-02-20;10:47;Caisses Ocrelia;La Seyne-sur-Mer;2;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0477;2026-02-20;10:54;Caisses Ocrelia;Martigues;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0478;2026-02-20;20:11;Caisses Ocrelia;Nîmes Ville Active;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0479;2026-02-21;09:58;Caisses Ocrelia;Marseille La Valentine;4;demande de création d'un compte caissier;0;;éditeur
+INC-0480;2026-02-21;10:16;Caisses Ocrelia;Toulon La Garde;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0481;2026-02-21;10:36;Comptabilité générale;Siège;4;demande d'un accès;0;;éditeur
+INC-0482;2026-02-21;18:01;Caisses Ocrelia;Avignon Sud;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0483;2026-02-21;18:30;Caisses Ocrelia;Orange Nord;4;demande de création d'un compte caissier;0;;éditeur
+INC-0484;2026-02-22;19:11;EDI fournisseurs;Siège;3;message de commande (ORDERS) rejeté par un fournisseur;0;;DSI
+INC-0485;2026-02-23;09:02;Fiches produits;Siège;3;fichier Excel d'un chef de produit corrompu;0;;DSI
+INC-0486;2026-02-23;10:51;Caisses Ocrelia;Châteaurenard;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0487;2026-02-23;16:10;Entrepôt (WMS);Entrepôt Salon;2;réassort d'un magasin parti incomplet;0;;DSI
+INC-0488;2026-02-24;08:20;Caisses Ocrelia;Cavaillon Est;4;demande de création d'un compte caissier;0;;éditeur
+INC-0489;2026-02-24;14:12;Site de vente en ligne;Web;3;code promotion refusé;0;;DSI
+INC-0490;2026-02-25;10:21;Caisses Ocrelia;Marseille La Valentine;3;la caisse redémarre seule;0;;DSI
+INC-0491;2026-02-25;19:23;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;164;DSI
+INC-0492;2026-02-25;19:56;Caisses Ocrelia;Aix-en-Provence;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0493;2026-02-26;16:45;Caisses Ocrelia;Avignon Sud;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0494;2026-02-26;17:00;EDI fournisseurs;Siège;3;message de commande (ORDERS) rejeté par un fournisseur;0;;DSI
+INC-0495;2026-02-26;18:39;Caisses Ocrelia;Cavaillon Est;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0496;2026-02-26;19:56;Réseau des magasins (hors portefeuille);Pertuis Sud;2;liaison du magasin coupée pendant 281 minutes;281;;opérateur
+INC-0497;2026-02-26;20:01;Caisses Ocrelia;Pertuis Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (281 minutes);0;0;DSI
+INC-0498;2026-02-27;13:13;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;DSI
+INC-0499;2026-02-27;14:09;Fidélité et CRM;Siège;3;points de fidélité non crédités;0;;éditeur
+INC-0500;2026-02-27;17:03;Caisses Ocrelia;Vitrolles;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-0501;2026-02-27;17:03;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-0502;2026-02-28;08:00;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;DSI
+INC-0503;2026-02-28;16:15;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;éditeur
+INC-0504;2026-02-28;18:19;ERP Ocrelia;Siège;2;écart de stock entre ERP et inventaire;0;;éditeur
+INC-0505;2026-03-02;08:47;EDI fournisseurs;Siège;2;message de commande (ORDERS) rejeté par un fournisseur;0;;prestataire
+INC-0506;2026-03-02;10:04;Paiement par carte;Istres;3;terminal à remplacer;0;;prestataire
+INC-0507;2026-03-02;15:16;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;éditeur
+INC-0508;2026-03-03;14:55;Caisses Ocrelia;Châteaurenard;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0509;2026-03-03;18:05;Site de vente en ligne;Web;1;site inaccessible (panne chez l'éditeur);110;18000;éditeur
+INC-0510;2026-03-04;07:40;ERP Valdorée;Carpentras (Valdorée);3;traitement de nuit en échec, relancé à la main;0;;éditeur
+INC-0511;2026-03-04;10:06;Caisses Valdorée;Cavaillon (Valdorée);3;le ticket sort en double;0;;DSI
+INC-0512;2026-03-04;11:32;Caisses Ocrelia;Cavaillon Est;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0513;2026-03-04;13:56;Fidélité et CRM;Siège;3;client en double dans la base;0;;éditeur
+INC-0514;2026-03-05;08:09;Site de vente en ligne;Web;3;lenteur du site;0;;éditeur
+INC-0515;2026-03-05;14:13;Fiches produits;Siège;3;prix différent entre le site et le magasin;0;;DSI
+INC-0516;2026-03-05;18:16;ERP Valdorée;Carpentras (Valdorée);3;lenteur générale;0;;DSI
+INC-0517;2026-03-06;08:24;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;éditeur
+INC-0518;2026-03-06;09:26;ERP Ocrelia;Siège;2;prix faux sur un produit en promotion;0;;éditeur
+INC-0519;2026-03-06;13:25;Caisses Ocrelia;Salon-de-Provence;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0520;2026-03-06;14:14;Caisses Valdorée;Apt (Valdorée);3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0521;2026-03-06;17:35;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;189;DSI
+INC-0522;2026-03-06;19:19;Caisses Ocrelia;Draguignan;2;la caisse redémarre seule;0;;DSI
+INC-0523;2026-03-06;20:28;Caisses Ocrelia;Brignoles;3;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0524;2026-03-07;10:28;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;DSI
+INC-0525;2026-03-07;14:03;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;235;DSI
+INC-0526;2026-03-08;15:31;Caisses Ocrelia;La Seyne-sur-Mer;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-0527;2026-03-09;16:11;Caisses Valdorée;Orange (Valdorée);4;demande de création d'un compte caissier;0;;éditeur
+INC-0528;2026-03-10;07:16;EDI fournisseurs;Siège;2;avis d'expédition manquant : réception saisie à la main;0;;DSI
+INC-0529;2026-03-10;08:31;Caisses Ocrelia;Aubagne;3;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0530;2026-03-11;08:05;ERP Valdorée;Carpentras (Valdorée);3;lenteur générale;0;;DSI
+INC-0531;2026-03-11;10:57;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;éditeur
+INC-0532;2026-03-11;12:56;Caisses Valdorée;Montélimar (Valdorée);2;la caisse se fige au paiement;22;;DSI
+INC-0533;2026-03-11;15:49;Réseau des magasins (hors portefeuille);Avignon Nord;2;liaison du magasin coupée pendant 112 minutes;112;;opérateur
+INC-0534;2026-03-11;15:51;Caisses Ocrelia;Avignon Nord;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (112 minutes);0;0;DSI
+INC-0535;2026-03-11;19:34;Caisses Ocrelia;Avignon Sud;2;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0536;2026-03-11;20:48;Entrepôt (WMS);Entrepôt Salon;2;réassort d'un magasin parti incomplet;0;;DSI
+INC-0537;2026-03-12;13:53;Gestion des commandes web;Web;2;statut de commande faux dans l'espace client;0;580;DSI
+INC-0538;2026-03-12;13:57;Réseau des magasins (hors portefeuille);Draguignan;2;liaison du magasin coupée pendant 174 minutes;174;;opérateur
+INC-0539;2026-03-12;14:03;Caisses Ocrelia;Draguignan;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (174 minutes);0;0;DSI
+INC-0540;2026-03-12;15:39;Caisses Ocrelia;Toulon La Garde;3;la caisse redémarre seule;0;;DSI
+INC-0541;2026-03-12;16:14;Caisses Ocrelia;Vitrolles;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0542;2026-03-12;20:40;Planning Valdorée;Orange (Valdorée);3;abonnement refusé : carte bancaire expirée;0;;DSI
+INC-0543;2026-03-13;10:24;Tableaux de bord;Siège;3;tableau du lundi pas à jour;0;;DSI
+INC-0544;2026-03-13;11:47;Paiement par carte;Marseille Grand Littoral;3;terminal de paiement hors service;0;;prestataire
+INC-0545;2026-03-14;09:07;Caisses Ocrelia;Orange Nord;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0546;2026-03-14;12:23;Entrepôt (WMS);Entrepôt Salon;2;réassort d'un magasin parti incomplet;0;;DSI
+INC-0547;2026-03-14;13:57;Caisses Ocrelia;Avignon Nord;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0548;2026-03-14;15:00;Comptabilité générale;Siège;3;écriture d'achat en double;0;;DSI
+INC-0549;2026-03-14;15:33;Caisses Valdorée;Cavaillon (Valdorée);2;la remise fidélité n'est pas appliquée;0;;DSI
+INC-0550;2026-03-15;07:07;Caisses Ocrelia;Istres;3;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0551;2026-03-16;07:26;Site de vente en ligne;Web;2;code promotion refusé;0;;éditeur
+INC-0552;2026-03-16;11:45;Site de vente en ligne;Web;3;page produit sans prix;0;;DSI
+INC-0553;2026-03-16;19:31;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;DSI
+INC-0554;2026-03-17;16:07;Caisses Valdorée;Nyons (Valdorée);4;demande de création d'un compte caissier;0;;DSI
+INC-0555;2026-03-17;20:28;Réseau des magasins (hors portefeuille);Aubagne;2;liaison du magasin coupée pendant 208 minutes;208;;opérateur
+INC-0556;2026-03-17;20:30;Caisses Ocrelia;Aubagne;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (208 minutes);0;0;DSI
+INC-0557;2026-03-18;09:47;Caisses Ocrelia;Gardanne;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0558;2026-03-18;12:56;Réseau des magasins (hors portefeuille);Toulon La Garde;2;liaison du magasin coupée pendant 177 minutes;177;;opérateur
+INC-0559;2026-03-18;12:57;Caisses Ocrelia;Toulon La Garde;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (177 minutes);0;0;DSI
+INC-0560;2026-03-18;14:07;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;DSI
+INC-0561;2026-03-18;17:44;Caisses Valdorée;Cavaillon (Valdorée);2;la caisse se fige au paiement;12;;éditeur
+INC-0562;2026-03-18;20:55;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;DSI
+INC-0563;2026-03-19;08:52;Caisses Valdorée;Montélimar (Valdorée);3;le serveur de caisse redémarre seul;0;;éditeur
+INC-0564;2026-03-19;15:05;EDI fournisseurs;Siège;2;avis d'expédition manquant : réception saisie à la main;0;;DSI
+INC-0565;2026-03-19;17:06;Caisses Ocrelia;Istres;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0566;2026-03-19;20:18;Gestion des commandes web;Web;2;statut de commande faux dans l'espace client;0;108;DSI
+INC-0567;2026-03-20;16:20;Caisses Ocrelia;Cavaillon Est;3;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0568;2026-03-20;16:55;Caisses Ocrelia;Manosque;2;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0569;2026-03-20;17:26;Réseau des magasins (hors portefeuille);Nîmes Ville Active;2;liaison du magasin coupée pendant 82 minutes;82;;opérateur
+INC-0570;2026-03-20;17:27;Caisses Ocrelia;Nîmes Ville Active;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (82 minutes);0;0;DSI
+INC-0571;2026-03-20;17:56;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;548;DSI
+INC-0572;2026-03-21;10:14;Réseau des magasins (hors portefeuille);Cavaillon (Valdorée);2;liaison du magasin coupée pendant 140 minutes;140;;opérateur
+INC-0573;2026-03-21;10:20;Caisses Valdorée;Cavaillon (Valdorée);1;réseau coupé : caisses arrêtées, passage au carnet papier, clients partis sans acheter;140;9000;DSI
+INC-0574;2026-03-21;12:17;Caisses Ocrelia;Martigues;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-0575;2026-03-21;19:54;Comptes pros;Siège;3;facture mensuelle d'un artisan non partie;0;;éditeur
+INC-0576;2026-03-23;12:15;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;233;DSI
+INC-0577;2026-03-24;11:23;Caisses Ocrelia;Aubagne;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0578;2026-03-24;11:47;Caisses Ocrelia;Gardanne;2;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0579;2026-03-25;10:58;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;éditeur
+INC-0580;2026-03-25;18:19;ERP Valdorée;Carpentras (Valdorée);3;lenteur générale;0;;DSI
+INC-0581;2026-03-25;19:57;Caisses Ocrelia;Manosque;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0582;2026-03-26;19:30;Caisses Ocrelia;Châteaurenard;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0583;2026-03-26;20:19;Paie et RH;Siège;4;demande d'un accès;0;;éditeur
+INC-0584;2026-03-27;09:04;Réseau des magasins (hors portefeuille);Aix-en-Provence;2;liaison du magasin coupée pendant 147 minutes;147;;opérateur
+INC-0585;2026-03-27;09:08;Caisses Ocrelia;Aix-en-Provence;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (147 minutes);0;0;DSI
+INC-0586;2026-03-27;11:12;ERP Valdorée;Carpentras (Valdorée);2;commande fournisseur envoyée en double par e-mail;0;;DSI
+INC-0587;2026-03-27;12:18;Caisses Ocrelia;Marseille La Valentine;4;demande de création d'un compte caissier;0;;DSI
+INC-0588;2026-03-27;15:23;Caisses Valdorée;Nyons (Valdorée);2;la caisse se fige au paiement;10;;DSI
+INC-0589;2026-03-27;19:15;Réseau des magasins (hors portefeuille);Marseille Grand Littoral;2;liaison du magasin coupée pendant 291 minutes;291;;opérateur
+INC-0590;2026-03-27;19:16;Caisses Ocrelia;Marseille Grand Littoral;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (291 minutes);0;0;DSI
+INC-0591;2026-03-28;10:17;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;éditeur
+INC-0592;2026-03-28;13:33;Caisses Ocrelia;Istres;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0593;2026-03-28;14:22;Tableaux de bord;Siège;4;demande d'un nouvel indicateur;0;;DSI
+INC-0594;2026-03-28;15:17;Caisses Ocrelia;Nîmes Ville Active;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0595;2026-03-28;18:45;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;311;DSI
+INC-0596;2026-03-28;20:45;Site de vente en ligne;Web;2;page produit sans prix;0;;DSI
+INC-0597;2026-03-29;20:37;Caisses Ocrelia;Orange Nord;2;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0598;2026-03-30;09:40;Caisses Ocrelia;Istres;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0599;2026-03-30;11:12;ERP Valdorée;Carpentras (Valdorée);3;lenteur générale;0;;DSI
+INC-0600;2026-03-30;12:43;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;éditeur
+INC-0601;2026-03-30;17:57;Caisses Valdorée;Valréas (Valdorée);3;le serveur de caisse redémarre seul;0;;éditeur
+INC-0602;2026-03-30;20:12;Paie et RH;Siège;3;planning d'un magasin non publié;0;;DSI
+INC-0603;2026-04-01;10:14;Site de vente en ligne;Web;2;lenteur du site;15;;DSI
+INC-0604;2026-04-01;10:40;Fidélité et CRM;Siège;3;e-mail de campagne parti avec un lien cassé;0;;éditeur
+INC-0605;2026-04-01;10:57;Caisses Ocrelia;Orange Nord;2;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0606;2026-04-01;14:55;Réseau des magasins (hors portefeuille);Avignon Sud;2;liaison du magasin coupée pendant 205 minutes;205;;opérateur
+INC-0607;2026-04-01;14:59;Caisses Ocrelia;Avignon Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (205 minutes);0;0;DSI
+INC-0608;2026-04-02;08:03;Caisses Ocrelia;Arles;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0609;2026-04-02;09:34;Paiement par carte;La Seyne-sur-Mer;3;terminal de paiement hors service;0;;prestataire
+INC-0610;2026-04-02;12:48;Caisses Ocrelia;Brignoles;3;la caisse redémarre seule;0;;éditeur
+INC-0611;2026-04-02;13:20;Réseau des magasins (hors portefeuille);Cavaillon Est;2;liaison du magasin coupée pendant 197 minutes;197;;opérateur
+INC-0612;2026-04-02;13:26;Caisses Ocrelia;Cavaillon Est;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (197 minutes);0;0;DSI
+INC-0613;2026-04-02;17:25;Paiement par carte;Salon-de-Provence;2;terminal à remplacer;0;;prestataire
+INC-0614;2026-04-02;17:59;Paiement par carte;Cavaillon Est;3;paiement sans contact refusé;0;;prestataire
+INC-0615;2026-04-03;10:41;Caisses Valdorée;Nyons (Valdorée);3;la remise fidélité n'est pas appliquée;0;;DSI
+INC-0616;2026-04-03;12:32;Caisses Ocrelia;Marseille Grand Littoral;3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-0617;2026-04-03;14:50;Caisses Valdorée;Orange (Valdorée);3;la remise fidélité n'est pas appliquée;0;;DSI
+INC-0618;2026-04-04;09:13;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;éditeur
+INC-0619;2026-04-04;10:46;Fichier fidélité Valdorée;Carpentras (Valdorée);3;désinscription d'un client non prise en compte;0;;DSI
+INC-0620;2026-04-04;10:56;Caisses Ocrelia;La Seyne-sur-Mer;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0621;2026-04-04;18:35;Gestion des commandes web;Web;3;réservation de stock en double;0;646;DSI
+INC-0622;2026-04-06;11:08;Réseau des magasins (hors portefeuille);Châteaurenard;2;liaison du magasin coupée pendant 56 minutes;56;;opérateur
+INC-0623;2026-04-06;11:09;Caisses Ocrelia;Châteaurenard;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (56 minutes);0;0;DSI
+INC-0624;2026-04-06;15:34;Caisses Ocrelia;Martigues;2;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0625;2026-04-07;08:11;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;DSI
+INC-0626;2026-04-07;17:52;Caisses Valdorée;Valréas (Valdorée);4;demande de création d'un compte caissier;0;;DSI
+INC-0627;2026-04-07;20:07;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;274;DSI
+INC-0628;2026-04-08;12:51;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;307;DSI
+INC-0629;2026-04-08;20:03;Caisses Valdorée;Apt (Valdorée);3;le ticket sort en double;0;;DSI
+INC-0630;2026-04-09;07:05;EDI fournisseurs;Siège;2;avis d'expédition (DESADV) reçu en double;0;;prestataire
+INC-0631;2026-04-09;09:38;Caisses Valdorée;Nyons (Valdorée);3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0632;2026-04-09;13:56;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;551;DSI
+INC-0633;2026-04-09;20:37;Caisses Valdorée;Montélimar (Valdorée);2;l'imprimante de tickets ne répond plus;20;;DSI
+INC-0634;2026-04-09;20:40;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;524;DSI
+INC-0635;2026-04-10;08:00;Caisses Ocrelia;Toulon La Garde;3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-0636;2026-04-10;12:37;ERP Valdorée;Carpentras (Valdorée);3;écart de stock après inventaire;0;;éditeur
+INC-0637;2026-04-10;14:58;Caisses Ocrelia;Gardanne;3;la caisse redémarre seule;0;;DSI
+INC-0638;2026-04-10;16:29;Caisses Ocrelia;Aix-en-Provence;2;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0639;2026-04-11;08:31;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;619;DSI
+INC-0640;2026-04-11;10:03;Réseau des magasins (hors portefeuille);Martigues;2;liaison du magasin coupée pendant 212 minutes;212;;opérateur
+INC-0641;2026-04-11;10:09;Caisses Ocrelia;Martigues;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (212 minutes);0;0;DSI
+INC-0642;2026-04-11;10:22;Caisses Valdorée;Orange (Valdorée);3;la caisse se fige au paiement;0;;éditeur
+INC-0643;2026-04-11;14:29;Gestion des commandes web;Web;2;réservation de stock en double;0;549;DSI
+INC-0644;2026-04-11;15:20;Paiement par carte;tous les magasins;1;panne chez le prestataire de paiement : paiement par carte impossible dans les 33 magasins;45;22000;prestataire
+INC-0645;2026-04-11;15:26;Caisses Ocrelia;Toulon La Garde;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0646;2026-04-11;16:18;Caisses Ocrelia;Brignoles;3;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-0647;2026-04-11;20:34;Site de vente en ligne;Web;2;photo absente sur une page produit;0;;éditeur
+INC-0648;2026-04-12;09:52;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;644;DSI
+INC-0649;2026-04-13;08:09;Caisses Ocrelia;Avignon Nord;4;demande de création d'un compte caissier;0;;DSI
+INC-0650;2026-04-14;12:34;Caisses Ocrelia;Châteaurenard;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0651;2026-04-14;13:41;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;136;DSI
+INC-0652;2026-04-14;15:30;Caisses Ocrelia;Orange Nord;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0653;2026-04-14;16:22;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;DSI
+INC-0654;2026-04-14;17:06;EDI fournisseurs;Siège;2;avis d'expédition manquant : réception saisie à la main;0;;prestataire
+INC-0655;2026-04-14;18:24;Caisses Valdorée;Valréas (Valdorée);4;demande de création d'un compte caissier;0;;DSI
+INC-0656;2026-04-14;19:18;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-0657;2026-04-15;09:49;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;DSI
+INC-0658;2026-04-15;16:28;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;DSI
+INC-0659;2026-04-16;13:37;Caisses Ocrelia;Marseille La Valentine;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0660;2026-04-16;18:58;Entrepôt (WMS);Entrepôt Salon;2;emplacement de stock faux;0;;DSI
+INC-0661;2026-04-16;19:17;Caisses Valdorée;Valréas (Valdorée);3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-0662;2026-04-17;10:02;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-0663;2026-04-17;12:35;Fidélité et CRM;Siège;3;e-mail de campagne parti avec un lien cassé;0;;DSI
+INC-0664;2026-04-18;10:44;Réseau des magasins (hors portefeuille);Orange (Valdorée);2;liaison du magasin coupée pendant 95 minutes;95;;opérateur
+INC-0665;2026-04-18;10:47;Caisses Valdorée;Orange (Valdorée);1;réseau coupé : caisses arrêtées, passage au carnet papier, clients partis sans acheter;95;6000;DSI
+INC-0666;2026-04-18;10:52;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;éditeur
+INC-0667;2026-04-18;17:18;ERP Ocrelia;Siège;2;prix faux sur un produit en promotion;0;;éditeur
+INC-0668;2026-04-20;17:47;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-0669;2026-04-20;18:08;Fidélité et CRM;Siège;3;points de fidélité non crédités;0;;éditeur
+INC-0670;2026-04-21;07:11;Caisses Valdorée;Valréas (Valdorée);4;demande de création d'un compte caissier;0;;DSI
+INC-0671;2026-04-21;13:27;ERP Valdorée;Carpentras (Valdorée);2;commande fournisseur envoyée en double par e-mail;0;;DSI
+INC-0672;2026-04-22;07:52;Caisses Ocrelia;Martigues;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0673;2026-04-22;08:06;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;333;DSI
+INC-0674;2026-04-22;14:35;Tableaux de bord;Siège;3;chiffre de marge faux pour une famille;0;;DSI
+INC-0675;2026-04-23;07:13;Réseau des magasins (hors portefeuille);Cavaillon Est;2;liaison du magasin coupée pendant 85 minutes;85;;opérateur
+INC-0676;2026-04-23;07:19;Caisses Ocrelia;Cavaillon Est;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (85 minutes);0;0;DSI
+INC-0677;2026-04-23;12:39;EDI fournisseurs;Siège;2;avis d'expédition (DESADV) reçu en double;0;;DSI
+INC-0678;2026-04-23;14:00;Caisses Valdorée;Carpentras (Valdorée);4;demande de création d'un compte caissier;0;;DSI
+INC-0679;2026-04-23;19:30;Caisses Ocrelia;Orange Nord;4;demande de création d'un compte caissier;0;;DSI
+INC-0680;2026-04-23;20:05;Caisses Valdorée;Orange (Valdorée);2;la remise fidélité n'est pas appliquée;0;;éditeur
+INC-0681;2026-04-24;10:21;Paie et RH;Siège;3;bulletin de paie à corriger;0;;éditeur
+INC-0682;2026-04-24;14:14;Comptabilité générale;Siège;4;demande d'un accès;0;;DSI
+INC-0683;2026-04-25;07:21;Caisses Ocrelia;Manosque;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0684;2026-04-25;14:17;Caisses Valdorée;Montélimar (Valdorée);3;le ticket sort en double;0;;DSI
+INC-0685;2026-04-27;11:13;Réseau des magasins (hors portefeuille);Draguignan;2;liaison du magasin coupée pendant 224 minutes;224;;opérateur
+INC-0686;2026-04-27;11:19;Caisses Ocrelia;Draguignan;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (224 minutes);0;0;DSI
+INC-0687;2026-04-27;16:03;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;éditeur
+INC-0688;2026-04-27;16:42;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;394;DSI
+INC-0689;2026-04-27;17:32;Tableaux de bord;Siège;2;tableau du lundi pas à jour;0;;DSI
+INC-0690;2026-04-28;07:28;Comptes pros;Siège;2;remise pro mal appliquée sur un devis;0;;éditeur
+INC-0691;2026-04-28;09:38;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;éditeur
+INC-0692;2026-04-28;11:45;Réseau des magasins (hors portefeuille);Manosque;2;liaison du magasin coupée pendant 186 minutes;186;;opérateur
+INC-0693;2026-04-28;11:51;Caisses Ocrelia;Manosque;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (186 minutes);0;0;DSI
+INC-0694;2026-04-28;14:01;Site de vente en ligne;Web;3;code promotion refusé;0;;éditeur
+INC-0695;2026-04-28;18:47;Planning Valdorée;Valréas (Valdorée);2;planning de la semaine non envoyé aux équipes;0;;DSI
+INC-0696;2026-04-29;13:09;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;éditeur
+INC-0697;2026-04-30;12:32;EDI fournisseurs;Siège;2;message de commande (ORDERS) rejeté par un fournisseur;0;;prestataire
+INC-0698;2026-04-30;20:05;Fidélité et CRM;Siège;3;e-mail de campagne parti avec un lien cassé;0;;éditeur
+INC-0699;2026-05-01;07:35;Caisses Ocrelia;Avignon Nord;2;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0700;2026-05-01;11:54;ERP Valdorée;Carpentras (Valdorée);3;lenteur générale;0;;DSI
+INC-0701;2026-05-01;20:34;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;320;DSI
+INC-0702;2026-05-01;20:51;Tableaux de bord;Siège;3;chiffre de marge faux pour une famille;0;;DSI
+INC-0703;2026-05-02;07:11;Caisses Ocrelia;Salon-de-Provence;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0704;2026-05-02;08:17;ERP Valdorée;Carpentras (Valdorée);3;traitement de nuit en échec, relancé à la main;0;;éditeur
+INC-0705;2026-05-02;08:42;Paiement par carte;Pertuis Sud;3;paiement sans contact refusé;0;;prestataire
+INC-0706;2026-05-03;11:25;Caisses Ocrelia;Arles;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0707;2026-05-04;10:59;Fiches produits;Siège;3;fichier Excel d'un chef de produit corrompu;0;;DSI
+INC-0708;2026-05-04;16:48;Paie et RH;Siège;3;bulletin de paie à corriger;0;;DSI
+INC-0709;2026-05-04;18:11;Caisses Valdorée;Nyons (Valdorée);3;la caisse se fige au paiement;0;;DSI
+INC-0710;2026-05-04;18:18;Gestion des commandes web;Web;3;réservation de stock en double;0;384;DSI
+INC-0711;2026-05-05;15:33;Comptabilité générale;Siège;3;écriture d'achat en double;0;;DSI
+INC-0712;2026-05-06;07:34;Comptes pros;Siège;3;facture PDF illisible pour le client;0;;éditeur
+INC-0713;2026-05-06;11:48;Paie et RH;Siège;3;planning d'un magasin non publié;0;;DSI
+INC-0714;2026-05-06;13:48;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;201;DSI
+INC-0715;2026-05-06;17:16;Tableaux de bord;Siège;4;demande d'un nouvel indicateur;0;;DSI
+INC-0716;2026-05-06;18:11;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;646;DSI
+INC-0717;2026-05-07;09:38;Caisses Ocrelia;Gardanne;2;la caisse redémarre seule;0;;éditeur
+INC-0718;2026-05-07;13:02;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;DSI
+INC-0719;2026-05-07;15:47;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;231;DSI
+INC-0720;2026-05-07;17:42;Caisses Ocrelia;Hyères;2;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0721;2026-05-07;18:00;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;161;DSI
+INC-0722;2026-05-07;18:33;Réseau des magasins (hors portefeuille);Vitrolles;2;liaison du magasin coupée pendant 275 minutes;275;;opérateur
+INC-0723;2026-05-07;18:35;Caisses Ocrelia;Vitrolles;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (275 minutes);0;0;DSI
+INC-0724;2026-05-07;20:17;Caisses Valdorée;Apt (Valdorée);3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0725;2026-05-08;09:14;Réseau des magasins (hors portefeuille);Toulon La Garde;2;liaison du magasin coupée pendant 80 minutes;80;;opérateur
+INC-0726;2026-05-08;09:17;Caisses Ocrelia;Toulon La Garde;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (80 minutes);0;0;DSI
+INC-0727;2026-05-08;12:31;Paie et RH;Siège;3;bulletin de paie à corriger;0;;éditeur
+INC-0728;2026-05-08;13:05;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;DSI
+INC-0729;2026-05-08;13:18;Entrepôt (WMS);Entrepôt Salon;2;réassort d'un magasin parti incomplet;0;;DSI
+INC-0730;2026-05-08;13:36;Entrepôt (WMS);Entrepôt Salon;3;emplacement de stock faux;0;;éditeur
+INC-0731;2026-05-08;13:40;Caisses Ocrelia;Draguignan;2;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0732;2026-05-08;14:38;Gestion des commandes web;Web;3;réservation de stock en double;0;95;DSI
+INC-0733;2026-05-08;20:47;Caisses Ocrelia;Salon-de-Provence;3;la caisse redémarre seule;0;;DSI
+INC-0734;2026-05-09;10:50;Réseau des magasins (hors portefeuille);Apt (Valdorée);2;liaison du magasin coupée pendant 210 minutes;210;;opérateur
+INC-0735;2026-05-09;10:51;Caisses Ocrelia;Aubagne;3;la caisse redémarre seule;0;;DSI
+INC-0736;2026-05-09;10:55;Caisses Valdorée;Apt (Valdorée);1;réseau coupé : caisses arrêtées, passage au carnet papier, clients partis sans acheter;210;12000;DSI
+INC-0737;2026-05-09;12:17;Caisses Ocrelia;Manosque;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-0738;2026-05-10;13:38;Fiches produits;Siège;3;fiche produit sans photo sur le site;0;;DSI
+INC-0739;2026-05-10;19:24;Caisses Ocrelia;Orange Nord;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0740;2026-05-11;10:57;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-0741;2026-05-11;15:44;Paie et RH;Siège;4;demande d'un accès;0;;DSI
+INC-0742;2026-05-12;09:02;Fidélité et CRM;Siège;3;client en double dans la base;0;;DSI
+INC-0743;2026-05-12;10:45;Gestion des commandes web;Web;3;réservation de stock en double;0;368;DSI
+INC-0744;2026-05-12;12:06;Comptes pros;Siège;3;facture mensuelle d'un artisan non partie;0;;DSI
+INC-0745;2026-05-12;17:11;Caisses Valdorée;Cavaillon (Valdorée);3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0746;2026-05-13;11:30;Réseau des magasins (hors portefeuille);Arles;2;liaison du magasin coupée pendant 225 minutes;225;;opérateur
+INC-0747;2026-05-13;11:36;Caisses Ocrelia;Arles;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (225 minutes);0;0;DSI
+INC-0748;2026-05-13;15:29;Caisses Valdorée;Montélimar (Valdorée);2;le serveur de caisse redémarre seul;18;;DSI
+INC-0749;2026-05-13;19:14;Caisses Ocrelia;Pertuis Sud;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0750;2026-05-14;11:26;Site de vente en ligne;Web;3;photo absente sur une page produit;0;;DSI
+INC-0751;2026-05-14;11:58;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;DSI
+INC-0752;2026-05-14;16:47;Caisses Ocrelia;La Seyne-sur-Mer;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0753;2026-05-14;20:09;Caisses Ocrelia;Draguignan;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0754;2026-05-15;16:10;Fidélité et CRM;Siège;3;points de fidélité non crédités;0;;éditeur
+INC-0755;2026-05-15;20:10;Caisses Valdorée;Orange (Valdorée);3;le ticket sort en double;0;;DSI
+INC-0756;2026-05-16;13:26;Réseau des magasins (hors portefeuille);Orange Nord;2;liaison du magasin coupée pendant 163 minutes;163;;opérateur
+INC-0757;2026-05-16;13:30;Caisses Ocrelia;Orange Nord;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (163 minutes);0;0;DSI
+INC-0758;2026-05-16;18:50;Caisses Valdorée;Montélimar (Valdorée);3;le serveur de caisse redémarre seul;0;;DSI
+INC-0759;2026-05-17;08:58;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;DSI
+INC-0760;2026-05-18;07:46;Caisses Valdorée;Valréas (Valdorée);3;le serveur de caisse redémarre seul;0;;éditeur
+INC-0761;2026-05-18;08:33;ERP Valdorée;Carpentras (Valdorée);3;lenteur générale;0;;éditeur
+INC-0762;2026-05-18;09:23;Caisses Ocrelia;Hyères;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0763;2026-05-18;10:08;Caisses Ocrelia;Châteaurenard;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0764;2026-05-18;11:29;Caisses Valdorée;Nyons (Valdorée);3;la caisse se fige au paiement;0;;DSI
+INC-0765;2026-05-18;11:59;Site de vente en ligne;Web;3;lenteur du site;0;;DSI
+INC-0766;2026-05-18;12:44;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;éditeur
+INC-0767;2026-05-18;18:23;Fiches produits;Siège;3;prix différent entre le site et le magasin;0;;DSI
+INC-0768;2026-05-19;07:49;Caisses Ocrelia;Martigues;4;demande de création d'un compte caissier;0;;DSI
+INC-0769;2026-05-19;15:56;Gestion des commandes web;Web;2;commande web restée « en préparation » après livraison;0;384;DSI
+INC-0770;2026-05-19;20:47;Caisses Ocrelia;Pertuis Sud;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0771;2026-05-20;07:24;Caisses Ocrelia;Gardanne;4;demande de création d'un compte caissier;0;;DSI
+INC-0772;2026-05-20;08:03;Réseau des magasins (hors portefeuille);Marseille Grand Littoral;2;liaison du magasin coupée pendant 299 minutes;299;;opérateur
+INC-0773;2026-05-20;08:09;Caisses Ocrelia;Marseille Grand Littoral;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (299 minutes);0;0;DSI
+INC-0774;2026-05-20;16:42;Caisses Ocrelia;Plan-de-Campagne;3;la caisse redémarre seule;0;;éditeur
+INC-0775;2026-05-21;11:28;Site de vente en ligne;Web;3;page produit sans prix;0;;éditeur
+INC-0776;2026-05-21;12:49;Caisses Ocrelia;Avignon Sud;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0777;2026-05-21;14:23;Entrepôt (WMS);Entrepôt Salon;3;lenteur à la validation des vagues;0;;éditeur
+INC-0778;2026-05-21;16:41;Caisses Valdorée;Nyons (Valdorée);2;le ticket sort en double;0;;éditeur
+INC-0779;2026-05-21;18:12;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;530;DSI
+INC-0780;2026-05-22;10:13;Caisses Ocrelia;Manosque;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0781;2026-05-22;12:23;Planning Valdorée;Orange (Valdorée);2;plus personne n'a le mot de passe administrateur;0;;DSI
+INC-0782;2026-05-22;12:36;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;éditeur
+INC-0783;2026-05-22;12:40;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;éditeur
+INC-0784;2026-05-22;17:21;Réseau des magasins (hors portefeuille);Pertuis Sud;2;liaison du magasin coupée pendant 263 minutes;263;;opérateur
+INC-0785;2026-05-22;17:26;Caisses Ocrelia;Pertuis Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (263 minutes);0;0;DSI
+INC-0786;2026-05-22;17:38;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;451;DSI
+INC-0787;2026-05-23;09:13;Fiches produits;Siège;3;fiche produit sans photo sur le site;0;;DSI
+INC-0788;2026-05-23;13:37;Caisses Valdorée;Apt (Valdorée);4;demande de création d'un compte caissier;0;;DSI
+INC-0789;2026-05-23;17:22;Caisses Valdorée;Apt (Valdorée);3;la caisse se fige au paiement;0;;éditeur
+INC-0790;2026-05-25;17:29;Caisses Ocrelia;Vitrolles;3;la caisse redémarre seule;0;;DSI
+INC-0791;2026-05-26;15:57;Caisses Ocrelia;Avignon Nord;2;la caisse redémarre seule;0;;DSI
+INC-0792;2026-05-27;14:30;Caisses Ocrelia;Martigues;3;la caisse redémarre seule;0;;DSI
+INC-0793;2026-05-27;14:41;Paiement par carte;Istres;3;terminal de paiement hors service;0;;prestataire
+INC-0794;2026-05-27;15:48;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-0795;2026-05-27;19:15;Site de vente en ligne;Web;3;lenteur du site;0;;éditeur
+INC-0796;2026-05-28;09:40;Site de vente en ligne;Web;3;lenteur du site;0;;éditeur
+INC-0797;2026-05-28;10:54;EDI fournisseurs;Siège;3;avis d'expédition manquant : réception saisie à la main;0;;prestataire
+INC-0798;2026-05-28;14:35;ERP Valdorée;Carpentras (Valdorée);2;écart de stock après inventaire;0;;DSI
+INC-0799;2026-05-29;10:10;Caisses Ocrelia;Marseille La Valentine;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0800;2026-05-29;11:31;Réseau des magasins (hors portefeuille);Avignon Sud;2;liaison du magasin coupée pendant 111 minutes;111;;opérateur
+INC-0801;2026-05-29;11:32;Caisses Ocrelia;Avignon Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (111 minutes);0;0;DSI
+INC-0802;2026-05-29;17:52;ERP Valdorée;Carpentras (Valdorée);3;lenteur générale;0;;éditeur
+INC-0803;2026-05-30;10:49;Réseau des magasins (hors portefeuille);Carpentras (Valdorée);2;liaison du magasin coupée pendant 60 minutes;60;;opérateur
+INC-0804;2026-05-30;10:51;Caisses Valdorée;Carpentras (Valdorée);1;réseau coupé : caisses arrêtées, passage au carnet papier, clients partis sans acheter;60;5000;DSI
+INC-0805;2026-05-30;12:49;EDI fournisseurs;Siège;2;message de commande (ORDERS) rejeté par un fournisseur;0;;DSI
+INC-0806;2026-05-30;18:53;Paiement par carte;Gardanne;3;terminal à remplacer;0;;prestataire
+INC-0807;2026-06-01;07:49;Caisses Ocrelia;La Seyne-sur-Mer;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0808;2026-06-01;08:03;ERP Ocrelia;Siège;2;prix faux sur un produit en promotion;0;;DSI
+INC-0809;2026-06-01;08:30;Caisses Valdorée;Nyons (Valdorée);2;l'imprimante de tickets ne répond plus;16;;éditeur
+INC-0810;2026-06-01;10:46;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;DSI
+INC-0811;2026-06-01;11:36;Caisses Ocrelia;Cavaillon Est;2;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0812;2026-06-01;16:04;Planning Valdorée;Montélimar (Valdorée);3;plus personne n'a le mot de passe administrateur;0;;DSI
+INC-0813;2026-06-01;19:02;Tableaux de bord;Siège;2;tableau du lundi pas à jour;0;;DSI
+INC-0814;2026-06-02;07:08;Fiches produits;Siège;3;fiche produit sans photo sur le site;0;;DSI
+INC-0815;2026-06-02;09:57;Comptabilité générale;Siège;3;écriture d'achat en double;0;;DSI
+INC-0816;2026-06-02;18:22;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;DSI
+INC-0817;2026-06-03;07:46;Caisses Valdorée;Orange (Valdorée);2;l'imprimante de tickets ne répond plus;12;;DSI
+INC-0818;2026-06-03;09:43;Comptabilité générale;Siège;3;facture fournisseur saisie en double;0;;DSI
+INC-0819;2026-06-03;11:09;Caisses Ocrelia;Istres;3;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0820;2026-06-03;17:01;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-0821;2026-06-03;17:15;Tableaux de bord;Siège;2;tableau du lundi pas à jour;0;;DSI
+INC-0822;2026-06-03;19:20;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;467;DSI
+INC-0823;2026-06-04;17:10;Comptabilité générale;Siège;4;demande d'un accès;0;;DSI
+INC-0824;2026-06-05;08:42;Fiches produits;Siège;3;fiche produit sans photo sur le site;0;;DSI
+INC-0825;2026-06-05;14:55;ERP Valdorée;Carpentras (Valdorée);2;commande fournisseur envoyée en double par e-mail;0;;DSI
+INC-0826;2026-06-05;17:05;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;DSI
+INC-0827;2026-06-07;13:43;Réseau des magasins (hors portefeuille);Plan-de-Campagne;2;liaison du magasin coupée pendant 74 minutes;74;;opérateur
+INC-0828;2026-06-07;13:49;Caisses Ocrelia;Plan-de-Campagne;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (74 minutes);0;0;DSI
+INC-0829;2026-06-07;13:56;Caisses Ocrelia;Avignon Nord;3;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-0830;2026-06-07;16:51;Caisses Valdorée;Montélimar (Valdorée);3;le serveur de caisse redémarre seul;0;;DSI
+INC-0831;2026-06-08;10:26;Paie et RH;Siège;3;planning d'un magasin non publié;0;;DSI
+INC-0832;2026-06-08;13:52;Caisses Ocrelia;Gardanne;2;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0833;2026-06-08;15:25;Caisses Ocrelia;Nîmes;4;demande de création d'un compte caissier;0;;éditeur
+INC-0834;2026-06-08;19:28;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;éditeur
+INC-0835;2026-06-09;07:13;Paie et RH;Siège;3;bulletin de paie à corriger;0;;éditeur
+INC-0836;2026-06-09;19:56;Caisses Ocrelia;Gardanne;2;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0837;2026-06-10;07:34;Caisses Ocrelia;Orange Nord;2;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0838;2026-06-10;08:09;Caisses Valdorée;Valréas (Valdorée);3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-0839;2026-06-10;08:41;Site de vente en ligne;Web;3;page produit sans prix;0;;DSI
+INC-0840;2026-06-10;08:55;Réseau des magasins (hors portefeuille);Manosque;2;liaison du magasin coupée pendant 159 minutes;159;;opérateur
+INC-0841;2026-06-10;08:59;Caisses Ocrelia;Manosque;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (159 minutes);0;0;DSI
+INC-0842;2026-06-11;10:04;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;éditeur
+INC-0843;2026-06-11;10:24;Caisses Ocrelia;La Seyne-sur-Mer;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0844;2026-06-11;12:36;Caisses Ocrelia;Aix-en-Provence;2;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-0845;2026-06-11;13:55;Entrepôt (WMS);Entrepôt Salon;3;scanner de quai déconnecté;0;;DSI
+INC-0846;2026-06-11;15:30;Entrepôt (WMS);Entrepôt Salon;3;lenteur à la validation des vagues;0;;éditeur
+INC-0847;2026-06-11;18:42;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;644;DSI
+INC-0848;2026-06-12;07:10;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;éditeur
+INC-0849;2026-06-12;07:51;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;DSI
+INC-0850;2026-06-12;13:17;Caisses Valdorée;Orange (Valdorée);2;l'imprimante de tickets ne répond plus;22;;éditeur
+INC-0851;2026-06-12;14:19;Caisses Valdorée;Orange (Valdorée);2;le serveur de caisse redémarre seul;14;;DSI
+INC-0852;2026-06-12;18:46;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;DSI
+INC-0853;2026-06-12;19:40;Fidélité et CRM;Siège;3;client en double dans la base;0;;DSI
+INC-0854;2026-06-12;20:41;ERP Valdorée;Carpentras (Valdorée);3;traitement de nuit en échec, relancé à la main;0;;éditeur
+INC-0855;2026-06-13;19:32;Fiches produits;Siège;3;fiche produit sans photo sur le site;0;;DSI
+INC-0856;2026-06-13;19:43;Réseau des magasins (hors portefeuille);Cavaillon Est;2;liaison du magasin coupée pendant 263 minutes;263;;opérateur
+INC-0857;2026-06-13;19:45;Caisses Ocrelia;Cavaillon Est;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (263 minutes);0;0;DSI
+INC-0858;2026-06-16;11:59;Réseau des magasins (hors portefeuille);Marseille Grand Littoral;2;liaison du magasin coupée pendant 161 minutes;161;;opérateur
+INC-0859;2026-06-16;12:04;Caisses Ocrelia;Marseille Grand Littoral;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (161 minutes);0;0;DSI
+INC-0860;2026-06-16;16:09;Caisses Ocrelia;Plan-de-Campagne;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-0861;2026-06-16;16:29;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;503;DSI
+INC-0862;2026-06-17;07:45;ERP Valdorée;Carpentras (Valdorée);1;"disque du serveur en panne ; restauration depuis la copie de la nuit (disque USB de la réserve) ; une journée de saisie perdue, commandes fournisseurs ressaisies";960;0;DSI
+INC-0863;2026-06-17;08:28;Caisses Valdorée;Orange (Valdorée);3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0864;2026-06-17;18:32;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;381;DSI
+INC-0865;2026-06-17;20:22;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;DSI
+INC-0866;2026-06-19;13:14;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-0867;2026-06-19;16:28;Caisses Valdorée;Nyons (Valdorée);3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0868;2026-06-19;16:50;Caisses Valdorée;Nyons (Valdorée);3;la caisse se fige au paiement;0;;éditeur
+INC-0869;2026-06-19;20:42;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;DSI
+INC-0870;2026-06-21;09:08;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-0871;2026-06-22;09:55;Caisses Ocrelia;Aubagne;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0872;2026-06-22;12:31;Paiement par carte;Avignon Nord;2;terminal de paiement hors service;0;;prestataire
+INC-0873;2026-06-22;13:15;Site de vente en ligne;Web;2;page produit sans prix;0;;DSI
+INC-0874;2026-06-22;14:09;Comptabilité générale;Siège;4;demande d'un accès;0;;éditeur
+INC-0875;2026-06-23;08:10;Entrepôt (WMS);Entrepôt Salon;2;étiquette de colis illisible;0;;DSI
+INC-0876;2026-06-23;10:02;EDI fournisseurs;Siège;2;avis d'expédition manquant : réception saisie à la main;0;;DSI
+INC-0877;2026-06-23;14:26;Comptes pros;Siège;2;facture mensuelle d'un artisan non partie;0;;éditeur
+INC-0878;2026-06-24;10:02;Caisses Ocrelia;Arles;2;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0879;2026-06-24;15:56;ERP Ocrelia;Siège;2;prix faux sur un produit en promotion;0;;DSI
+INC-0880;2026-06-25;12:24;ERP Valdorée;Carpentras (Valdorée);3;lenteur générale;0;;DSI
+INC-0881;2026-06-25;12:45;Site de vente en ligne;Web;2;page produit sans prix;0;;éditeur
+INC-0882;2026-06-25;13:54;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;461;DSI
+INC-0883;2026-06-25;17:42;Tableaux de bord;Siège;2;chiffre de marge faux pour une famille;0;;DSI
+INC-0884;2026-06-26;10:14;Caisses Ocrelia;Salon-de-Provence;4;demande de création d'un compte caissier;0;;DSI
+INC-0885;2026-06-26;13:32;Entrepôt (WMS);Entrepôt Salon;3;lenteur à la validation des vagues;0;;éditeur
+INC-0886;2026-06-26;14:08;Caisses Ocrelia;Toulon La Garde;3;la caisse redémarre seule;0;;DSI
+INC-0887;2026-06-26;14:42;ERP Ocrelia;Siège;3;lenteur à la saisie des commandes fournisseurs;0;;éditeur
+INC-0888;2026-06-26;16:23;Caisses Ocrelia;Avignon Nord;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0889;2026-06-26;16:35;Comptes pros;Siège;3;facture mensuelle d'un artisan non partie;0;;DSI
+INC-0890;2026-06-26;16:58;Caisses Valdorée;Pertuis (Valdorée);3;la caisse se fige au paiement;0;;éditeur
+INC-0891;2026-06-27;08:39;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;614;DSI
+INC-0892;2026-06-27;10:25;Réseau des magasins (hors portefeuille);Pertuis (Valdorée);2;liaison du magasin coupée pendant 180 minutes;180;;opérateur
+INC-0893;2026-06-27;10:28;Caisses Valdorée;Pertuis (Valdorée);1;réseau coupé : caisses arrêtées, passage au carnet papier, clients partis sans acheter;180;11000;DSI
+INC-0894;2026-06-27;11:41;Caisses Valdorée;Orange (Valdorée);4;demande de création d'un compte caissier;0;;éditeur
+INC-0895;2026-06-27;12:31;Caisses Ocrelia;Toulon La Garde;3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-0896;2026-06-27;13:20;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;578;DSI
+INC-0897;2026-06-27;18:50;Caisses Valdorée;Pertuis (Valdorée);2;l'imprimante de tickets ne répond plus;18;;éditeur
+INC-0898;2026-06-29;08:01;Gestion des commandes web;Web;2;commande web restée « en préparation » après livraison;0;445;DSI
+INC-0899;2026-06-29;10:35;Gestion des commandes web;Web;3;réservation de stock en double;0;300;DSI
+INC-0900;2026-06-29;14:28;Caisses Valdorée;Valréas (Valdorée);3;le ticket sort en double;0;;éditeur
+INC-0901;2026-06-29;14:46;Caisses Ocrelia;Marseille La Valentine;2;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0902;2026-06-29;16:22;EDI fournisseurs;Siège;3;avis d'expédition manquant : réception saisie à la main;0;;prestataire
+INC-0903;2026-06-29;18:20;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;éditeur
+INC-0904;2026-06-30;08:31;Caisses Ocrelia;Marseille La Valentine;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0905;2026-06-30;11:25;Caisses Valdorée;Nyons (Valdorée);2;l'imprimante de tickets ne répond plus;23;;éditeur
+INC-0906;2026-06-30;12:30;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;éditeur
+INC-0907;2026-06-30;14:43;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;éditeur
+INC-0908;2026-07-01;12:07;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;343;DSI
+INC-0909;2026-07-01;12:46;Réseau des magasins (hors portefeuille);Salon-de-Provence;2;liaison du magasin coupée pendant 121 minutes;121;;opérateur
+INC-0910;2026-07-01;12:52;Caisses Ocrelia;Salon-de-Provence;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (121 minutes);0;0;DSI
+INC-0911;2026-07-01;18:04;Caisses Ocrelia;Manosque;3;la caisse redémarre seule;0;;éditeur
+INC-0912;2026-07-01;19:41;Paiement par carte;Marseille Grand Littoral;2;terminal de paiement hors service;0;;prestataire
+INC-0913;2026-07-02;08:38;Caisses Ocrelia;Cavaillon Est;2;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-0914;2026-07-02;20:35;Caisses Valdorée;Valréas (Valdorée);2;la caisse se fige au paiement;12;;éditeur
+INC-0915;2026-07-02;20:44;Comptabilité générale;Siège;4;demande d'un accès;0;;éditeur
+INC-0916;2026-07-02;20:50;Site de vente en ligne;Web;2;photo absente sur une page produit;0;;éditeur
+INC-0917;2026-07-03;07:38;Caisses Ocrelia;Brignoles;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0918;2026-07-03;10:43;Tableaux de bord;Siège;2;cube indisponible le lundi matin;173;;DSI
+INC-0919;2026-07-03;10:49;Caisses Ocrelia;Orange Nord;3;la caisse redémarre seule;0;;DSI
+INC-0920;2026-07-03;18:32;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;éditeur
+INC-0921;2026-07-04;07:04;Caisses Ocrelia;Gardanne;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0922;2026-07-04;08:00;Caisses Ocrelia;Istres;3;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-0923;2026-07-04;10:04;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;éditeur
+INC-0924;2026-07-04;13:15;Entrepôt (WMS);Entrepôt Salon;2;étiquette de colis illisible;0;;éditeur
+INC-0925;2026-07-06;14:39;Entrepôt (WMS);Entrepôt Salon;3;emplacement de stock faux;0;;DSI
+INC-0926;2026-07-06;17:00;Gestion des commandes web;Web;2;statut de commande faux dans l'espace client;0;559;DSI
+INC-0927;2026-07-07;08:06;Caisses Valdorée;Valréas (Valdorée);3;le ticket sort en double;0;;éditeur
+INC-0928;2026-07-07;10:56;Caisses Ocrelia;Avignon Nord;2;la caisse redémarre seule;0;;DSI
+INC-0929;2026-07-07;11:45;Caisses Valdorée;Cavaillon (Valdorée);3;la remise fidélité n'est pas appliquée;0;;éditeur
+INC-0930;2026-07-07;18:13;Caisses Ocrelia;Avignon Nord;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0931;2026-07-09;13:51;Fidélité et CRM;Siège;3;e-mail de campagne parti avec un lien cassé;0;;éditeur
+INC-0932;2026-07-09;14:54;Caisses Valdorée;Apt (Valdorée);3;le ticket sort en double;0;;éditeur
+INC-0933;2026-07-10;08:45;Caisses Ocrelia;La Seyne-sur-Mer;4;demande de création d'un compte caissier;0;;DSI
+INC-0934;2026-07-10;10:58;Caisses Ocrelia;Nîmes Ville Active;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0935;2026-07-10;17:32;Caisses Valdorée;Orange (Valdorée);3;la caisse se fige au paiement;0;;éditeur
+INC-0936;2026-07-10;19:08;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;192;DSI
+INC-0937;2026-07-11;09:30;Caisses Ocrelia;Martigues;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-0938;2026-07-11;10:27;Réseau des magasins (hors portefeuille);Montélimar (Valdorée);2;liaison du magasin coupée pendant 240 minutes;240;;opérateur
+INC-0939;2026-07-11;10:33;Caisses Valdorée;Montélimar (Valdorée);1;réseau coupé : caisses arrêtées, passage au carnet papier, clients partis sans acheter;240;16000;DSI
+INC-0940;2026-07-11;14:40;Entrepôt (WMS);Entrepôt Salon;2;étiquette de colis illisible;0;;éditeur
+INC-0941;2026-07-11;20:36;Caisses Ocrelia;Salon-de-Provence;3;la caisse redémarre seule;0;;DSI
+INC-0942;2026-07-13;07:06;Tableaux de bord;Siège;2;chiffre de marge faux pour une famille;0;;DSI
+INC-0943;2026-07-13;10:25;Caisses Ocrelia;Marseille Grand Littoral;3;la caisse redémarre seule;0;;éditeur
+INC-0944;2026-07-13;10:53;Planning Valdorée;Carpentras (Valdorée);2;plus personne n'a le mot de passe administrateur;0;;DSI
+INC-0945;2026-07-14;07:33;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;307;DSI
+INC-0946;2026-07-14;14:11;Caisses Valdorée;Apt (Valdorée);2;l'imprimante de tickets ne répond plus;16;;éditeur
+INC-0947;2026-07-14;16:36;Réseau des magasins (hors portefeuille);Draguignan;2;liaison du magasin coupée pendant 259 minutes;259;;opérateur
+INC-0948;2026-07-14;16:39;Caisses Ocrelia;Draguignan;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (259 minutes);0;0;DSI
+INC-0949;2026-07-14;17:39;Fidélité et CRM;Siège;3;e-mail de campagne parti avec un lien cassé;0;;éditeur
+INC-0950;2026-07-15;19:55;Tableaux de bord;Siège;2;chiffre de marge faux pour une famille;0;;DSI
+INC-0951;2026-07-15;20:05;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;242;DSI
+INC-0952;2026-07-16;07:30;Caisses Valdorée;Valréas (Valdorée);3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0953;2026-07-16;10:48;Caisses Valdorée;Orange (Valdorée);3;la remise fidélité n'est pas appliquée;0;;DSI
+INC-0954;2026-07-17;08:08;Caisses Ocrelia;Hyères;2;la caisse redémarre seule;0;;DSI
+INC-0955;2026-07-18;09:29;Caisses Ocrelia;Nîmes;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0956;2026-07-18;17:33;Caisses Ocrelia;Draguignan;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-0957;2026-07-18;17:57;Caisses Valdorée;Cavaillon (Valdorée);3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-0958;2026-07-18;19:18;Caisses Ocrelia;Manosque;3;la caisse redémarre seule;0;;DSI
+INC-0959;2026-07-19;12:42;Fichier fidélité Valdorée;Carpentras (Valdorée);3;fichier fidélité verrouillé, ouvert par un autre poste;0;;DSI
+INC-0960;2026-07-19;14:40;Fiches produits;Siège;3;fiche produit sans photo sur le site;0;;DSI
+INC-0961;2026-07-20;08:00;Paiement par carte;Avignon Sud;3;paiement sans contact refusé;0;;prestataire
+INC-0962;2026-07-20;15:26;ERP Valdorée;Carpentras (Valdorée);3;lenteur générale;0;;éditeur
+INC-0963;2026-07-20;20:39;Gestion des commandes web;Web;2;commande web restée « en préparation » après livraison;0;329;DSI
+INC-0964;2026-07-21;16:03;Site de vente en ligne;Web;2;page produit sans prix;0;;DSI
+INC-0965;2026-07-21;16:03;Fidélité et CRM;Siège;3;points de fidélité non crédités;0;;éditeur
+INC-0966;2026-07-21;16:54;Comptes pros;Siège;3;remise pro mal appliquée sur un devis;0;;DSI
+INC-0967;2026-07-21;18:32;Caisses Ocrelia;Cavaillon Est;3;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-0968;2026-07-22;16:39;Gestion des commandes web;Web;2;statut de commande faux dans l'espace client;0;601;DSI
+INC-0969;2026-07-22;17:19;Caisses Ocrelia;Arles;2;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-0970;2026-07-22;18:12;ERP Ocrelia;Siège;2;prix faux sur un produit en promotion;0;;DSI
+INC-0971;2026-07-22;19:31;Caisses Valdorée;Nyons (Valdorée);3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0972;2026-07-22;20:45;Paie et RH;Siège;3;planning d'un magasin non publié;0;;éditeur
+INC-0973;2026-07-23;08:41;Caisses Valdorée;Orange (Valdorée);3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-0974;2026-07-23;10:28;Fidélité et CRM;Siège;3;client en double dans la base;0;;éditeur
+INC-0975;2026-07-23;12:22;Planning Valdorée;Nyons (Valdorée);2;plus personne n'a le mot de passe administrateur;0;;DSI
+INC-0976;2026-07-23;12:43;Caisses Valdorée;Carpentras (Valdorée);3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0977;2026-07-23;13:49;Comptes pros;Siège;2;devis impossible à transformer en commande;53;;éditeur
+INC-0978;2026-07-24;09:22;Caisses Valdorée;Nyons (Valdorée);3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0979;2026-07-24;09:54;Fichier fidélité Valdorée;Carpentras (Valdorée);3;désinscription d'un client non prise en compte;0;;DSI
+INC-0980;2026-07-24;12:56;Caisses Ocrelia;Hyères;2;la caisse redémarre seule;0;;éditeur
+INC-0981;2026-07-24;13:27;Caisses Ocrelia;Nîmes Ville Active;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-0982;2026-07-24;14:48;Comptabilité générale;Siège;4;demande d'un accès;0;;éditeur
+INC-0983;2026-07-24;15:58;Paiement par carte;Aubagne;3;terminal de paiement hors service;0;;prestataire
+INC-0984;2026-07-25;08:34;Comptabilité générale;Siège;3;facture fournisseur saisie en double;0;;éditeur
+INC-0985;2026-07-25;12:51;Caisses Ocrelia;Salon-de-Provence;3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-0986;2026-07-25;18:00;Paie et RH;Siège;3;bulletin de paie à corriger;0;;éditeur
+INC-0987;2026-07-25;19:45;Tableaux de bord;Siège;4;demande d'un nouvel indicateur;0;;DSI
+INC-0988;2026-07-25;20:12;Entrepôt (WMS);Entrepôt Salon;3;scanner de quai déconnecté;0;;DSI
+INC-0989;2026-07-28;09:14;Tableaux de bord;Siège;3;cube indisponible le lundi matin;0;;DSI
+INC-0990;2026-07-28;15:24;ERP Valdorée;Carpentras (Valdorée);3;traitement de nuit en échec, relancé à la main;0;;éditeur
+INC-0991;2026-07-29;10:54;Paiement par carte;La Seyne-sur-Mer;2;paiement sans contact refusé;0;;prestataire
+INC-0992;2026-07-29;18:27;Entrepôt (WMS);Entrepôt Salon;2;réassort d'un magasin parti incomplet;0;;éditeur
+INC-0993;2026-07-29;19:20;Réseau des magasins (hors portefeuille);Nîmes;2;liaison du magasin coupée pendant 266 minutes;266;;opérateur
+INC-0994;2026-07-29;19:25;Caisses Ocrelia;Nîmes;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (266 minutes);0;0;DSI
+INC-0995;2026-07-30;14:21;Réseau des magasins (hors portefeuille);Martigues;2;liaison du magasin coupée pendant 297 minutes;297;;opérateur
+INC-0996;2026-07-30;14:23;Caisses Ocrelia;Martigues;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (297 minutes);0;0;DSI
+INC-0997;2026-07-30;15:34;ERP Valdorée;Carpentras (Valdorée);3;traitement de nuit en échec, relancé à la main;0;;DSI
+INC-0998;2026-07-30;17:32;ERP Valdorée;Carpentras (Valdorée);3;écart de stock après inventaire;0;;éditeur
+INC-0999;2026-07-31;07:01;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;497;DSI
+INC-1000;2026-07-31;08:36;Paie et RH;Siège;3;planning d'un magasin non publié;0;;éditeur
+INC-1001;2026-07-31;08:46;Fichier fidélité Valdorée;Carpentras (Valdorée);3;fichier fidélité verrouillé, ouvert par un autre poste;0;;DSI
+INC-1002;2026-07-31;09:55;Caisses Valdorée;Montélimar (Valdorée);3;la caisse se fige au paiement;0;;éditeur
+INC-1003;2026-07-31;10:09;Réseau des magasins (hors portefeuille);Orange Nord;2;liaison du magasin coupée pendant 127 minutes;127;;opérateur
+INC-1004;2026-07-31;10:13;Caisses Ocrelia;Orange Nord;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (127 minutes);0;0;DSI
+INC-1005;2026-07-31;15:03;Comptes pros;Siège;2;facture PDF illisible pour le client;0;;DSI
+INC-1006;2026-07-31;15:05;EDI fournisseurs;Siège;3;avis d'expédition manquant : réception saisie à la main;0;;DSI
+INC-1007;2026-07-31;19:46;Caisses Valdorée;Carpentras (Valdorée);3;le ticket sort en double;0;;DSI
+INC-1008;2026-07-31;20:18;Caisses Ocrelia;Hyères;2;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-1009;2026-08-01;08:30;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-1010;2026-08-01;12:43;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;DSI
+INC-1011;2026-08-01;14:53;Réseau des magasins (hors portefeuille);Pertuis Sud;2;liaison du magasin coupée pendant 275 minutes;275;;opérateur
+INC-1012;2026-08-01;14:55;Caisses Ocrelia;Pertuis Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (275 minutes);0;0;DSI
+INC-1013;2026-08-01;16:01;Caisses Ocrelia;Hyères;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-1014;2026-08-01;17:46;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;DSI
+INC-1015;2026-08-03;07:08;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-1016;2026-08-03;08:16;Entrepôt (WMS);Entrepôt Salon;3;emplacement de stock faux;0;;éditeur
+INC-1017;2026-08-03;14:21;Caisses Valdorée;Carpentras (Valdorée);3;le serveur de caisse redémarre seul;0;;DSI
+INC-1018;2026-08-04;13:16;Entrepôt (WMS);Entrepôt Salon;3;scanner de quai déconnecté;0;;DSI
+INC-1019;2026-08-04;17:39;Fidélité et CRM;Siège;3;client en double dans la base;0;;DSI
+INC-1020;2026-08-05;09:36;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-1021;2026-08-05;15:29;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;176;DSI
+INC-1022;2026-08-06;09:08;Caisses Ocrelia;Pertuis Sud;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-1023;2026-08-06;13:17;Caisses Ocrelia;Aubagne;4;demande de création d'un compte caissier;0;;éditeur
+INC-1024;2026-08-06;15:28;Caisses Ocrelia;Châteaurenard;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-1025;2026-08-06;17:31;Paie et RH;Siège;4;demande d'un accès;0;;DSI
+INC-1026;2026-08-06;19:37;Caisses Ocrelia;Nîmes Ville Active;2;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-1027;2026-08-07;15:25;Caisses Ocrelia;Aix-en-Provence;3;la caisse redémarre seule;0;;éditeur
+INC-1028;2026-08-08;07:11;Caisses Ocrelia;Istres;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-1029;2026-08-08;10:13;Réseau des magasins (hors portefeuille);Cavaillon (Valdorée);2;liaison du magasin coupée pendant 120 minutes;120;;opérateur
+INC-1030;2026-08-08;10:17;Caisses Valdorée;Cavaillon (Valdorée);1;réseau coupé : caisses arrêtées, passage au carnet papier, clients partis sans acheter;120;7000;DSI
+INC-1031;2026-08-08;10:33;Gestion des commandes web;Web;3;réservation de stock en double;0;230;DSI
+INC-1032;2026-08-08;20:07;Tableaux de bord;Siège;3;chiffre de marge faux pour une famille;0;;DSI
+INC-1033;2026-08-10;11:51;Site de vente en ligne;Web;3;code promotion refusé;0;;éditeur
+INC-1034;2026-08-10;20:14;Site de vente en ligne;Web;3;lenteur du site;0;;éditeur
+INC-1035;2026-08-11;14:48;Caisses Valdorée;Valréas (Valdorée);3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-1036;2026-08-11;18:14;Caisses Ocrelia;Pertuis Sud;2;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-1037;2026-08-11;18:18;Réseau des magasins (hors portefeuille);Hyères;2;liaison du magasin coupée pendant 173 minutes;173;;opérateur
+INC-1038;2026-08-11;18:21;Caisses Ocrelia;Hyères;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (173 minutes);0;0;DSI
+INC-1039;2026-08-11;19:22;Caisses Valdorée;Valréas (Valdorée);4;demande de création d'un compte caissier;0;;DSI
+INC-1040;2026-08-12;09:27;Réseau des magasins (hors portefeuille);Vitrolles;2;liaison du magasin coupée pendant 20 minutes;20;;opérateur
+INC-1041;2026-08-12;09:29;Caisses Ocrelia;Vitrolles;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (20 minutes);0;0;DSI
+INC-1042;2026-08-12;11:49;Tableaux de bord;Siège;4;demande d'un nouvel indicateur;0;;DSI
+INC-1043;2026-08-12;12:52;Caisses Ocrelia;Brignoles;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-1044;2026-08-12;13:17;Caisses Ocrelia;Arles;4;demande de création d'un compte caissier;0;;DSI
+INC-1045;2026-08-12;19:55;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;DSI
+INC-1046;2026-08-13;16:11;Gestion des commandes web;Web;3;commande web restée « en préparation » après livraison;0;358;DSI
+INC-1047;2026-08-14;10:59;Caisses Valdorée;Pertuis (Valdorée);2;la remise fidélité n'est pas appliquée;0;;éditeur
+INC-1048;2026-08-14;19:09;Caisses Ocrelia;Plan-de-Campagne;3;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-1049;2026-08-14;20:32;Caisses Ocrelia;Brignoles;3;la caisse redémarre seule;0;;DSI
+INC-1050;2026-08-15;09:23;Caisses Valdorée;Carpentras (Valdorée);3;la caisse se fige au paiement;0;;éditeur
+INC-1051;2026-08-15;14:36;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;éditeur
+INC-1052;2026-08-15;16:29;EDI fournisseurs;Siège;2;avis d'expédition manquant : réception saisie à la main;0;;prestataire
+INC-1053;2026-08-15;17:13;Fiches produits;Siège;3;fichier Excel d'un chef de produit corrompu;0;;DSI
+INC-1054;2026-08-15;18:55;Caisses Ocrelia;Avignon Nord;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-1055;2026-08-15;20:09;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;DSI
+INC-1056;2026-08-16;12:17;Caisses Valdorée;Nyons (Valdorée);4;demande de création d'un compte caissier;0;;éditeur
+INC-1057;2026-08-17;07:21;Réseau des magasins (hors portefeuille);Châteaurenard;2;liaison du magasin coupée pendant 172 minutes;172;;opérateur
+INC-1058;2026-08-17;07:27;Caisses Ocrelia;Châteaurenard;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (172 minutes);0;0;DSI
+INC-1059;2026-08-17;10:57;Caisses Valdorée;Nyons (Valdorée);2;le serveur de caisse redémarre seul;10;;DSI
+INC-1060;2026-08-17;16:59;Comptes pros;Siège;2;facture mensuelle d'un artisan non partie;0;;éditeur
+INC-1061;2026-08-17;19:04;Tableaux de bord;Siège;2;tableau du lundi pas à jour;0;;DSI
+INC-1062;2026-08-17;20:05;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;DSI
+INC-1063;2026-08-18;11:12;Caisses Valdorée;Pertuis (Valdorée);2;le serveur de caisse redémarre seul;17;;éditeur
+INC-1064;2026-08-18;14:34;Caisses Valdorée;Valréas (Valdorée);4;demande de création d'un compte caissier;0;;DSI
+INC-1065;2026-08-18;14:43;EDI fournisseurs;Siège;2;avis d'expédition (DESADV) reçu en double;0;;prestataire
+INC-1066;2026-08-18;19:25;Caisses Valdorée;Apt (Valdorée);3;le serveur de caisse redémarre seul;0;;DSI
+INC-1067;2026-08-18;20:19;Réseau des magasins (hors portefeuille);Orange Nord;2;liaison du magasin coupée pendant 69 minutes;69;;opérateur
+INC-1068;2026-08-18;20:20;Caisses Ocrelia;Orange Nord;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (69 minutes);0;0;DSI
+INC-1069;2026-08-19;07:26;Caisses Valdorée;Pertuis (Valdorée);2;la remise fidélité n'est pas appliquée;0;;éditeur
+INC-1070;2026-08-19;07:57;Caisses Ocrelia;Avignon Nord;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-1071;2026-08-19;11:18;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;545;DSI
+INC-1072;2026-08-19;13:12;Caisses Valdorée;Valréas (Valdorée);3;la remise fidélité n'est pas appliquée;0;;éditeur
+INC-1073;2026-08-19;19:19;Caisses Ocrelia;Toulon La Garde;2;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-1074;2026-08-20;07:14;Réseau des magasins (hors portefeuille);Pertuis Sud;2;liaison du magasin coupée pendant 123 minutes;123;;opérateur
+INC-1075;2026-08-20;07:15;Caisses Ocrelia;Pertuis Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (123 minutes);0;0;DSI
+INC-1076;2026-08-20;11:40;Caisses Valdorée;Orange (Valdorée);3;la remise fidélité n'est pas appliquée;0;;éditeur
+INC-1077;2026-08-20;16:22;Caisses Valdorée;Carpentras (Valdorée);3;le serveur de caisse redémarre seul;0;;éditeur
+INC-1078;2026-08-20;19:35;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;DSI
+INC-1079;2026-08-21;10:25;ERP Valdorée;Carpentras (Valdorée);3;écart de stock après inventaire;0;;éditeur
+INC-1080;2026-08-21;14:09;Paiement par carte;Orange Nord;3;terminal de paiement hors service;0;;prestataire
+INC-1081;2026-08-21;14:51;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;DSI
+INC-1082;2026-08-21;15:55;Caisses Valdorée;Pertuis (Valdorée);2;le ticket sort en double;0;;éditeur
+INC-1083;2026-08-22;11:09;Caisses Ocrelia;Vitrolles;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-1084;2026-08-22;12:11;Planning Valdorée;Apt (Valdorée);3;planning de la semaine non envoyé aux équipes;0;;DSI
+INC-1085;2026-08-22;14:58;Comptes pros;Siège;2;remise pro mal appliquée sur un devis;0;;éditeur
+INC-1086;2026-08-23;10:34;ERP Valdorée;Carpentras (Valdorée);2;écart de stock après inventaire;0;;DSI
+INC-1087;2026-08-24;16:41;Fichier fidélité Valdorée;Carpentras (Valdorée);3;désinscription d'un client non prise en compte;0;;DSI
+INC-1088;2026-08-24;19:19;Paiement par carte;Aubagne;2;terminal à remplacer;0;;prestataire
+INC-1089;2026-08-25;18:43;Fidélité et CRM;Siège;3;client en double dans la base;0;;éditeur
+INC-1090;2026-08-26;15:10;Tableaux de bord;Siège;3;tableau du lundi pas à jour;0;;DSI
+INC-1091;2026-08-26;16:02;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;DSI
+INC-1092;2026-08-26;16:08;Planning Valdorée;Cavaillon (Valdorée);2;planning de la semaine non envoyé aux équipes;0;;DSI
+INC-1093;2026-08-27;08:35;Caisses Valdorée;Cavaillon (Valdorée);3;le serveur de caisse redémarre seul;0;;DSI
+INC-1094;2026-08-27;10:17;Caisses Ocrelia;Avignon Sud;2;l'imprimante de tickets ne répond plus;0;;DSI
+INC-1095;2026-08-27;12:16;Caisses Valdorée;Montélimar (Valdorée);4;demande de création d'un compte caissier;0;;éditeur
+INC-1096;2026-08-27;14:34;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;86;DSI
+INC-1097;2026-08-27;20:42;Caisses Ocrelia;Pertuis Sud;4;demande de création d'un compte caissier;0;;DSI
+INC-1098;2026-08-28;08:12;Caisses Valdorée;Apt (Valdorée);3;la caisse se fige au paiement;0;;DSI
+INC-1099;2026-08-28;12:48;Caisses Ocrelia;Aix-en-Provence;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-1100;2026-08-28;14:16;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;619;DSI
+INC-1101;2026-08-29;15:12;Caisses Ocrelia;Hyères;2;le terminal de paiement est déconnecté de la caisse;0;;DSI
+INC-1102;2026-08-29;18:28;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;éditeur
+INC-1103;2026-08-30;10:54;Entrepôt (WMS);Entrepôt Salon;3;scanner de quai déconnecté;0;;éditeur
+INC-1104;2026-08-31;13:09;Caisses Ocrelia;Manosque;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-1105;2026-08-31;14:08;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;DSI
+INC-1106;2026-08-31;16:51;Caisses Ocrelia;Toulon La Garde;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-1107;2026-08-31;19:06;Caisses Ocrelia;Hyères;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-1108;2026-09-01;09:00;Comptes pros;Siège;4;"demande : émettre les factures des artisans par la plateforme agréée (obligation au 1er septembre 2026) ; transmise à la DAF";0;;DSI
+INC-1109;2026-09-01;10:14;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;DSI
+INC-1110;2026-09-01;11:38;Réseau des magasins (hors portefeuille);Brignoles;2;liaison du magasin coupée pendant 56 minutes;56;;opérateur
+INC-1111;2026-09-01;11:44;Caisses Ocrelia;Brignoles;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (56 minutes);0;0;DSI
+INC-1112;2026-09-01;12:27;Caisses Valdorée;Nyons (Valdorée);3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-1113;2026-09-01;13:20;Tableaux de bord;Siège;3;cube indisponible le lundi matin;0;;DSI
+INC-1114;2026-09-02;09:10;Entrepôt (WMS);Entrepôt Salon;3;emplacement de stock faux;0;;éditeur
+INC-1115;2026-09-02;09:54;Entrepôt (WMS);Entrepôt Salon;3;réassort d'un magasin parti incomplet;0;;éditeur
+INC-1116;2026-09-02;10:04;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-1117;2026-09-03;13:57;Réseau des magasins (hors portefeuille);Avignon Sud;2;liaison du magasin coupée pendant 275 minutes;275;;opérateur
+INC-1118;2026-09-03;14:01;Caisses Ocrelia;Avignon Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (275 minutes);0;0;DSI
+INC-1119;2026-09-03;18:38;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;DSI
+INC-1120;2026-09-03;19:14;Entrepôt (WMS);Entrepôt Salon;2;lenteur à la validation des vagues;49;;éditeur
+INC-1121;2026-09-03;19:49;Comptabilité générale;Siège;4;demande d'un accès;0;;DSI
+INC-1122;2026-09-04;09:34;ERP Valdorée;Carpentras (Valdorée);3;commande fournisseur envoyée en double par e-mail;0;;éditeur
+INC-1123;2026-09-04;12:03;Gestion des commandes web;Web;3;statut de commande faux dans l'espace client;0;201;DSI
+INC-1124;2026-09-04;17:49;Comptabilité générale;Siège;3;facture fournisseur saisie en double;0;;DSI
+INC-1125;2026-09-05;12:09;ERP Ocrelia;Siège;2;lenteur à la saisie des commandes fournisseurs;11;;éditeur
+INC-1126;2026-09-06;18:32;Caisses Ocrelia;Brignoles;3;le terminal de paiement est déconnecté de la caisse;0;;éditeur
+INC-1127;2026-09-07;10:14;Caisses Ocrelia;Draguignan;3;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-1128;2026-09-07;15:29;Paiement par carte;Marseille Grand Littoral;2;terminal de paiement hors service;0;;prestataire
+INC-1129;2026-09-07;16:30;Caisses Ocrelia;Draguignan;3;la caisse redémarre seule;0;;DSI
+INC-1130;2026-09-07;17:06;Caisses Ocrelia;Nîmes;3;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-1131;2026-09-07;17:14;Fidélité et CRM;Siège;3;points de fidélité non crédités;0;;DSI
+INC-1132;2026-09-08;08:02;Site de vente en ligne;Web;3;code promotion refusé;0;;éditeur
+INC-1133;2026-09-08;09:04;Caisses Ocrelia;Marseille Grand Littoral;3;le lecteur de codes-barres ne lit plus;0;;DSI
+INC-1134;2026-09-08;10:47;Comptabilité générale;Siège;3;facture fournisseur F-26-1123 rejetée par la plateforme agréée (SIREN du fournisseur absent);0;;DSI
+INC-1135;2026-09-08;13:06;Gestion des commandes web;Web;3;commande retrait annulée : produit indiqué en stock, absent en rayon;0;365;DSI
+INC-1136;2026-09-08;13:35;Site de vente en ligne;Web;3;code promotion refusé;0;;DSI
+INC-1137;2026-09-08;15:20;Caisses Ocrelia;Aubagne;4;demande de création d'un compte caissier;0;;DSI
+INC-1138;2026-09-08;17:00;ERP Valdorée;Carpentras (Valdorée);2;lenteur générale;102;;éditeur
+INC-1139;2026-09-09;11:40;ERP Valdorée;Carpentras (Valdorée);3;écart de stock après inventaire;0;;éditeur
+INC-1140;2026-09-09;12:54;Entrepôt (WMS);Entrepôt Salon;3;étiquette de colis illisible;0;;éditeur
+INC-1141;2026-09-09;18:17;Réseau des magasins (hors portefeuille);Arles;2;liaison du magasin coupée pendant 42 minutes;42;;opérateur
+INC-1142;2026-09-09;18:21;Caisses Ocrelia;Arles;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (42 minutes);0;0;DSI
+INC-1143;2026-09-09;20:17;Gestion des commandes web;Web;2;commande retrait annulée : produit indiqué en stock, absent en rayon;0;549;DSI
+INC-1144;2026-09-10;12:25;Caisses Ocrelia;Martigues;2;le tiroir-caisse ne s'ouvre plus;0;;éditeur
+INC-1145;2026-09-10;14:50;Caisses Ocrelia;Vitrolles;2;l'imprimante de tickets ne répond plus;0;;DSI
+INC-1146;2026-09-10;16:34;Caisses Valdorée;Orange (Valdorée);3;le ticket sort en double;0;;éditeur
+INC-1147;2026-09-10;17:14;Fidélité et CRM;Siège;3;e-mail de campagne parti avec un lien cassé;0;;éditeur
+INC-1148;2026-09-10;20:12;Caisses Valdorée;Montélimar (Valdorée);3;la caisse se fige au paiement;0;;éditeur
+INC-1149;2026-09-11;14:19;ERP Valdorée;Carpentras (Valdorée);2;lenteur générale;20;;DSI
+INC-1150;2026-09-12;07:13;Fidélité et CRM;Siège;3;client en double dans la base;0;;DSI
+INC-1151;2026-09-12;08:44;Entrepôt (WMS);Entrepôt Salon;2;réassort d'un magasin parti incomplet;0;;éditeur
+INC-1152;2026-09-12;10:20;Réseau des magasins (hors portefeuille);Nyons (Valdorée);2;liaison du magasin coupée pendant 150 minutes;150;;opérateur
+INC-1153;2026-09-12;10:26;Caisses Valdorée;Nyons (Valdorée);1;réseau coupé : caisses arrêtées, passage au carnet papier, clients partis sans acheter;150;8000;DSI
+INC-1154;2026-09-12;15:53;Caisses Valdorée;Pertuis (Valdorée);3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-1155;2026-09-12;20:29;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;DSI
+INC-1156;2026-09-14;08:46;Fidélité et CRM;Siège;3;points de fidélité non crédités;0;;DSI
+INC-1157;2026-09-14;18:14;Comptes pros;Siège;3;facture PDF illisible pour le client;0;;DSI
+INC-1158;2026-09-15;08:09;Caisses Ocrelia;Marseille La Valentine;3;le tiroir-caisse ne s'ouvre plus;0;;DSI
+INC-1159;2026-09-15;15:26;ERP Ocrelia;Siège;3;traitement de nuit terminé en retard (prix non mis à jour à l'ouverture);0;;éditeur
+INC-1160;2026-09-15;17:48;ERP Ocrelia;Siège;3;prix faux sur un produit en promotion;0;;DSI
+INC-1161;2026-09-15;20:47;Comptes pros;Siège;3;devis impossible à transformer en commande;0;;éditeur
+INC-1162;2026-09-16;08:12;Caisses Ocrelia;Nîmes;2;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-1163;2026-09-16;10:11;Caisses Ocrelia;Toulon La Garde;2;la caisse redémarre seule;0;;DSI
+INC-1164;2026-09-16;11:00;Paiement par carte;Brignoles;3;paiement sans contact refusé;0;;prestataire
+INC-1165;2026-09-17;09:12;Entrepôt (WMS);Entrepôt Salon;3;réassort d'un magasin parti incomplet;0;;éditeur
+INC-1166;2026-09-17;10:25;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;éditeur
+INC-1167;2026-09-17;10:54;Comptabilité générale;Siège;3;facture fournisseur F-26-1288 rejetée par la plateforme agréée (SIREN du fournisseur absent);0;;DSI
+INC-1168;2026-09-17;12:01;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;DSI
+INC-1169;2026-09-17;14:24;Fiches produits;Siège;3;caractéristiques fausses (dimensions);0;;DSI
+INC-1170;2026-09-17;17:33;Gestion des commandes web;Web;2;réservation de stock en double;0;533;DSI
+INC-1171;2026-09-17;17:49;Caisses Ocrelia;Vitrolles;3;l'imprimante de tickets ne répond plus;0;;éditeur
+INC-1172;2026-09-17;18:10;Caisses Valdorée;Pertuis (Valdorée);2;la caisse se fige au paiement;21;;DSI
+INC-1173;2026-09-17;19:11;Fichier fidélité Valdorée;Carpentras (Valdorée);3;fichier fidélité verrouillé, ouvert par un autre poste;0;;DSI
+INC-1174;2026-09-18;20:15;Paiement par carte;Hyères;2;terminal à remplacer;0;;prestataire
+INC-1175;2026-09-19;14:46;Réseau des magasins (hors portefeuille);Avignon Sud;2;liaison du magasin coupée pendant 141 minutes;141;;opérateur
+INC-1176;2026-09-19;14:49;Caisses Ocrelia;Avignon Sud;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (141 minutes);0;0;DSI
+INC-1177;2026-09-20;10:14;Réseau des magasins (hors portefeuille);Arles;2;liaison du magasin coupée pendant 87 minutes;87;;opérateur
+INC-1178;2026-09-20;10:17;Caisses Ocrelia;Arles;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (87 minutes);0;0;DSI
+INC-1179;2026-09-21;12:28;Paiement par carte;Istres;3;terminal à remplacer;0;;prestataire
+INC-1180;2026-09-21;17:53;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;DSI
+INC-1181;2026-09-21;18:48;Tableaux de bord;Siège;3;chiffre de marge faux pour une famille;0;;DSI
+INC-1182;2026-09-22;07:51;Caisses Ocrelia;Arles;3;la balance du rayon jardin envoie un mauvais poids;0;;DSI
+INC-1183;2026-09-22;12:39;Paiement par carte;Gardanne;3;paiement sans contact refusé;0;;prestataire
+INC-1184;2026-09-22;12:55;Caisses Ocrelia;Arles;4;demande de création d'un compte caissier;0;;DSI
+INC-1185;2026-09-22;13:46;Planning Valdorée;Pertuis (Valdorée);3;plus personne n'a le mot de passe administrateur;0;;DSI
+INC-1186;2026-09-23;10:11;Caisses Ocrelia;Orange Nord;2;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-1187;2026-09-23;15:25;EDI fournisseurs;Siège;3;avis d'expédition (DESADV) reçu en double;0;;prestataire
+INC-1188;2026-09-23;16:15;Comptes pros;Siège;3;facture mensuelle d'un artisan non partie;0;;DSI
+INC-1189;2026-09-23;19:24;Caisses Ocrelia;Avignon Sud;4;demande de création d'un compte caissier;0;;éditeur
+INC-1190;2026-09-24;10:50;Comptabilité générale;Siège;3;facture fournisseur F-26-1342 rejetée par la plateforme agréée (SIREN du fournisseur absent);0;;DSI
+INC-1191;2026-09-24;10:54;Site de vente en ligne;Web;3;page produit sans prix;0;;éditeur
+INC-1192;2026-09-24;17:06;Comptabilité générale;Siège;3;écriture d'achat en double;0;;DSI
+INC-1193;2026-09-24;17:57;ERP Ocrelia;Siège;2;prix faux sur un produit en promotion;0;;éditeur
+INC-1194;2026-09-24;18:50;Paiement par carte;Aix-en-Provence;2;terminal de paiement hors service;0;;prestataire
+INC-1195;2026-09-24;19:07;Caisses Ocrelia;Manosque;2;l'imprimante de tickets ne répond plus;0;;DSI
+INC-1196;2026-09-25;10:34;ERP Valdorée;Carpentras (Valdorée);2;écart de stock après inventaire;0;;éditeur
+INC-1197;2026-09-25;13:56;Caisses Valdorée;Orange (Valdorée);2;le serveur de caisse redémarre seul;12;;éditeur
+INC-1198;2026-09-25;15:11;Caisses Valdorée;Cavaillon (Valdorée);3;la remise fidélité n'est pas appliquée;0;;éditeur
+INC-1199;2026-09-25;19:34;Tableaux de bord;Siège;2;tableau du lundi pas à jour;0;;DSI
+INC-1200;2026-09-28;07:11;Caisses Ocrelia;Châteaurenard;3;le lecteur de codes-barres ne lit plus;0;;éditeur
+INC-1201;2026-09-28;08:20;ERP Ocrelia;Siège;3;écart de stock entre ERP et inventaire;0;;DSI
+INC-1202;2026-09-28;08:41;ERP Valdorée;Carpentras (Valdorée);3;traitement de nuit en échec, relancé à la main;0;;DSI
+INC-1203;2026-09-28;13:27;Paiement par carte;Salon-de-Provence;2;paiement sans contact refusé;0;;prestataire
+INC-1204;2026-09-28;15:23;Caisses Valdorée;Valréas (Valdorée);2;la remise fidélité n'est pas appliquée;0;;DSI
+INC-1205;2026-09-28;17:55;Site de vente en ligne;Web;3;lenteur du site;0;;DSI
+INC-1206;2026-09-28;17:55;Fidélité et CRM;Siège;4;demande d'un export de clients;0;;DSI
+INC-1207;2026-09-29;15:28;Caisses Valdorée;Carpentras (Valdorée);3;l'imprimante de tickets ne répond plus;0;;DSI
+INC-1208;2026-09-29;16:30;Caisses Ocrelia;Vitrolles;3;la balance du rayon jardin envoie un mauvais poids;0;;éditeur
+INC-1209;2026-09-29;16:49;ERP Ocrelia;Siège;4;demande d'un nouvel état de stock;0;;DSI
+INC-1210;2026-09-29;16:55;Réseau des magasins (hors portefeuille);Gardanne;2;liaison du magasin coupée pendant 218 minutes;218;;opérateur
+INC-1211;2026-09-29;16:59;Caisses Ocrelia;Gardanne;3;réseau coupé : caisses passées en mode hors ligne, tickets remontés au retour du réseau (218 minutes);0;0;DSI
+INC-1212;2026-09-29;20:36;ERP Valdorée;Carpentras (Valdorée);3;écart de stock après inventaire;0;;DSI
+INC-1213;2026-09-29;20:54;Comptes pros;Siège;2;facture PDF illisible pour le client;0;;éditeur
+INC-1214;2026-09-30;13:59;Paie et RH;Siège;4;demande d'un accès;0;;éditeur
+INC-1215;2026-09-30;15:50;Paie et RH;Siège;3;bulletin de paie à corriger;0;;éditeur
+INC-1216;2026-09-30;19:54;Paiement par carte;Arles;3;terminal à remplacer;0;;prestataire
